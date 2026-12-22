@@ -1,28 +1,127 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#10100f"><title>幸运游轮｜梦魇档案</title>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090b0e"><title>幸运游轮 · 交互档案</title>
 <style>
-:root{--gold:#d1b47d;--cream:#eee4d0;--ink:#11110f;--panel:#171714f2}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090a0b;color:var(--cream);font-family:"Songti SC","Noto Serif SC",serif}button{font:inherit;color:inherit;cursor:pointer}.screen{position:fixed;inset:0;display:none}.screen.active{display:flex}.cover{align-items:center;justify-content:center;text-align:center;background:linear-gradient(0deg,#090a0bf2,#090a0b55),url("assets/backgrounds/lobby.PNG") center/cover}.cover:after{content:"";position:absolute;inset:16px;border:1px solid #c6a36a66;pointer-events:none}.cover-content{position:relative;z-index:1;padding:28px}.kicker{font:10px system-ui;letter-spacing:.42em;color:var(--gold)}h1{font-size:clamp(36px,10vw,58px);font-weight:400;letter-spacing:.2em;margin:20px 0 10px;text-shadow:0 4px 24px #000}.cover p{font:12px/2 system-ui;color:#d0c5b1;letter-spacing:.15em}.primary{margin-top:34px;border:1px solid var(--gold);background:#241f17d9;padding:14px 42px;color:#f0d8a8;letter-spacing:.25em}.game{background:#090a0b}.scene-bg{position:absolute;inset:0;background:center center/cover no-repeat;transition:opacity .3s}.scene-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#080908a8 0%,transparent 24%,transparent 56%,#090a0bd9 100%),linear-gradient(90deg,#08090835,transparent 45%,#08090835)}.hud{position:absolute;z-index:2;top:env(safe-area-inset-top,0);left:0;right:0;padding:14px 17px;display:flex;justify-content:space-between;align-items:center;background:linear-gradient(#0809089c,transparent);font:10px system-ui;letter-spacing:.16em;color:#e2cfaa}.hud button,.icon-btn{background:#11110fc9;border:1px solid #b69b6c77;padding:9px 11px;color:#e6d2ad}.scene-name{position:absolute;z-index:2;left:18px;top:76px;font-size:20px;letter-spacing:.15em;text-shadow:0 2px 12px #000}.scene-sub{display:block;font:9px system-ui;letter-spacing:.2em;color:#d0b887;margin-top:6px}.hotspots{position:absolute;inset:0;z-index:3;pointer-events:none}.spot{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;border:1px solid #f2d7a1;background:#17130dc9;border-radius:30px;padding:9px 12px;font:11px system-ui;color:#f4e2bd;box-shadow:0 0 0 5px #d5b98722,0 5px 20px #000a;white-space:nowrap;animation:pulse 2.5s infinite}.spot:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#f1d6a0;margin-right:7px;box-shadow:0 0 8px #ffe3a6}@keyframes pulse{50%{box-shadow:0 0 0 9px #d5b98712,0 5px 20px #000a}}.bottom{position:absolute;z-index:4;bottom:0;left:0;right:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#080908ed 35%)}.hint{font:11px system-ui;color:#c8b99c;margin:0 0 10px 4px}.bottom-nav{display:flex;gap:7px}.bottom-nav button{flex:1;background:#171714e8;border:1px solid #746044;padding:11px 4px;font:10px system-ui;color:#d9c7a6}.bottom-nav button.active{background:#4a3b25;border-color:#d1b47d}.scene-drawer{position:absolute;z-index:5;bottom:85px;left:12px;right:12px;display:none;gap:6px;overflow-x:auto;padding:10px;background:#11110feF;border:1px solid #786346}.scene-drawer.show{display:flex}.scene-drawer button{flex:0 0 auto;background:#24221c;border:1px solid #5b4b34;padding:9px 12px;font:10px system-ui}.scene-drawer button.active{color:#f0d6a3;border-color:var(--gold)}.overlay{position:fixed;z-index:10;inset:0;background:#000b;display:none;align-items:flex-end;justify-content:center;padding:12px}.overlay.show{display:flex}.sheet{width:min(100%,620px);max-height:78vh;overflow:auto;background:var(--panel);border:1px solid #8c744f;padding:20px 18px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -15px 60px #000a}.sheet-head{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #64533b;padding-bottom:12px;margin-bottom:14px}.sheet h2{font-size:18px;font-weight:400;color:#e8cf9f;margin:0}.sheet p,.entry{font-size:13px;line-height:1.95;color:#d0c8b9}.sheet .action{width:100%;margin-top:12px;padding:12px;background:#393020;border:1px solid #a88a5a;color:#f0d8aa}.entry{padding:10px 0;border-bottom:1px solid #403a30}.entry small{display:block;color:#a99572;font:10px system-ui;margin-bottom:4px}.toast{position:absolute;z-index:8;top:20%;left:50%;transform:translateX(-50%);background:#14130feF;border:1px solid #b89a67;padding:11px 16px;color:#f1d8a7;font:12px system-ui;opacity:0;pointer-events:none;transition:opacity .3s}.toast.show{opacity:1}@media(min-width:700px){.scene-name{top:90px;left:5vw}.bottom{padding-left:5vw;padding-right:5vw}.hotspots{max-width:850px;left:50%;transform:translateX(-50%);width:100%}}
-</style></head><body>
-<section class="screen cover active" id="cover"><div class="cover-content"><div class="kicker">NIGHTMARE ARCHIVE · CASE 01</div><h1>幸运游轮</h1><p>欢迎登船。祝您拥有一段愉快的航程。</p><button class="primary" id="start">登船调查</button><p style="margin-top:24px;opacity:.65">原著副本交互档案 · 第542章起</p></div></section>
-<section class="screen game" id="game"><div class="scene-bg" id="sceneBg"></div><header class="hud"><span>LUCKY CRUISE</span><span id="chapter">第542章 · 序幕</span><button id="menuBtn">档案 ☰</button></header><div class="scene-name" id="sceneName">赌场大厅<span class="scene-sub" id="sceneSub">CASINO ATRIUM · INVESTIGATION</span></div><div class="hotspots" id="hotspots"></div><div class="toast" id="toast"></div><nav class="scene-drawer" id="sceneDrawer"></nav><footer class="bottom"><p class="hint" id="hint">点击场景中的调查标记，寻找异常。</p><div class="bottom-nav"><button class="active" data-panel="scenes">场景</button><button data-panel="journal">线索簿</button><button data-panel="people">人物</button><button data-panel="records">记录</button><button data-panel="save">存档</button></div></footer></section>
-<div class="overlay" id="overlay"><section class="sheet"><div class="sheet-head"><h2 id="sheetTitle">调查记录</h2><button class="icon-btn" id="close">关闭 ✕</button></div><div id="sheetBody"></div></section></div>
+:root{--paper:#e8dfce;--muted:#b5aa96;--gold:#c7a875;--line:#b99a684d;--ink:#090b0e;--panel:#111419f2}
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--ink);color:var(--paper);font-family:"Songti SC","Noto Serif SC",serif}button{font:inherit;color:inherit;cursor:pointer}button:focus-visible{outline:1px solid #e9d4a8;outline-offset:4px}
+.view{position:fixed;inset:0;display:none}.view.active{display:flex}
+#intro{align-items:center;justify-content:center;text-align:center;background:#080a0d url("assets/backgrounds/lobby.PNG") center/cover}
+#intro:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#080a0d99,#080a0d88 50%,#080a0df0)}
+.intro-frame{position:relative;width:min(88vw,540px);padding:clamp(34px,8vh,76px) 20px;border-top:1px solid #c7a87580;border-bottom:1px solid #c7a87580}
+.eyebrow{font:10px/1.8 system-ui,sans-serif;letter-spacing:.38em;color:var(--gold)}
+h1{font-weight:400;letter-spacing:.22em;font-size:clamp(36px,9vw,58px);margin:20px 0 8px;text-shadow:0 8px 30px #000}
+.intro-sub{font-size:12px;letter-spacing:.2em;color:#d2c5ad}
+.intro-meta{margin:34px 0 0;font:10px/2 system-ui,sans-serif;letter-spacing:.12em;color:#a89b85}
+.enter{margin-top:34px;padding:13px 42px;background:#b2935b16;border:1px solid #c7a875a6;color:#e6d4b4;letter-spacing:.3em;font-size:13px;transition:.25s}
+.enter:active{background:#b2935b44;transform:scale(.98)}
+#play{background:#07090c}
+.world-viewport{position:absolute;inset:0;overflow:hidden;background:#080a0d}
+.world{position:absolute;inset:0;transform:translate3d(0,0,0) scale(1);transform-origin:0 0;transition:transform .85s cubic-bezier(.2,.75,.2,1)}
+.art{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;animation:breath 24s ease-in-out infinite alternate}
+@keyframes breath{from{transform:scale(1.005)}to{transform:scale(1.045)}}
+.world-viewport:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,#05070ab8 0%,transparent 17%,transparent 65%,#05070ad9 100%),linear-gradient(90deg,#05070a36,transparent 30%,transparent 70%,#05070a30);z-index:1}
+.scene-grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.12;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.18'/%3E%3C/svg%3E")}
+.marker{position:absolute;z-index:3;left:var(--x);top:var(--y);width:34px;height:34px;transform:translate(-50%,-50%);border:0;background:transparent;border-radius:50%;padding:0}
+.marker:before{content:"";position:absolute;left:50%;top:50%;width:5px;height:5px;border-radius:50%;background:#f5dfb0;transform:translate(-50%,-50%);box-shadow:0 0 9px 3px #f0d29b99}
+.marker:after{content:"";position:absolute;inset:7px;border:1px solid #f0d9ad99;border-radius:50%;animation:ping 2.8s ease-out infinite}
+.marker.seen:before{background:#a7b4a7;box-shadow:0 0 6px #d4e1d099}.marker.seen:after{animation:none;border-color:#d2d6c766}
+@keyframes ping{0%{transform:scale(.55);opacity:.8}85%,100%{transform:scale(1.8);opacity:0}}
+.marker:active{background:#e9d2a522}
+.topbar{position:absolute;z-index:5;top:env(safe-area-inset-top,0);left:0;right:0;padding:15px 17px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(#07090cb0,transparent)}
+.brandmark{font:9px system-ui,sans-serif;letter-spacing:.28em;color:#d9c6a3}.chaptermark{font:10px system-ui,sans-serif;letter-spacing:.12em;color:#d0c3ad}
+.minimal-btn{border:1px solid #d0b88a66;background:#0b0d10a6;padding:8px 11px;color:#e0d2b8;font:10px system-ui,sans-serif;letter-spacing:.1em;backdrop-filter:blur(8px)}
+.scene-label{position:absolute;z-index:4;left:19px;top:calc(env(safe-area-inset-top,0px) + 62px);pointer-events:none;text-shadow:0 2px 12px #000}
+.scene-label strong{font-size:20px;font-weight:400;letter-spacing:.13em}.scene-label small{display:block;margin-top:5px;font:9px system-ui,sans-serif;letter-spacing:.2em;color:#d6bd91}
+.bottom-ui{position:absolute;z-index:5;bottom:0;left:0;right:0;padding:36px 17px calc(15px + env(safe-area-inset-bottom));display:flex;align-items:flex-end;justify-content:space-between;gap:12px;background:linear-gradient(transparent,#07090cf0)}
+.caption{max-width:65%;font-size:12px;line-height:1.7;color:#d8cebd;text-shadow:0 2px 8px #000}.caption em{display:block;font:9px system-ui,sans-serif;color:#b9a17b;letter-spacing:.15em;font-style:normal;margin-bottom:4px}
+.tools{display:flex;gap:8px;align-items:center}.round-btn{width:42px;height:42px;border-radius:50%;border:1px solid #c7a87580;background:#0c0f12c9;display:grid;place-items:center;color:#e4d2b2;font-size:16px;backdrop-filter:blur(8px)}
+.round-btn span{font:8px system-ui,sans-serif;letter-spacing:.06em}
+.focus-panel{position:absolute;z-index:7;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));padding:18px 18px 16px;background:linear-gradient(135deg,#171a1deF,#0d1014f5);border:1px solid #b99a686e;box-shadow:0 18px 60px #000b;display:none;animation:rise .35s ease-out}
+.focus-panel.show{display:block}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.focus-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.focus-tag{font:9px system-ui,sans-serif;letter-spacing:.2em;color:var(--gold)}.focus-title{font-size:19px;font-weight:400;letter-spacing:.08em;margin:0 0 8px}.focus-copy{font-size:12px;line-height:1.85;color:#cfc5b4;margin:0}.focus-actions{display:flex;justify-content:space-between;align-items:center;margin-top:16px}.text-action{border:0;background:none;color:#d9c49d;padding:8px 0;font:11px system-ui,sans-serif;letter-spacing:.1em}.record-action{border:1px solid #b99a68a0;background:#b99a6818;padding:9px 15px;color:#e5d2ac;font:10px system-ui,sans-serif;letter-spacing:.1em}
+#map,#archive{background:#0a0d11;overflow:auto;flex-direction:column;padding:calc(18px + env(safe-area-inset-top)) 18px calc(24px + env(safe-area-inset-bottom))}
+.page-head{display:flex;align-items:center;justify-content:space-between;padding:8px 0 18px;border-bottom:1px solid var(--line);margin-bottom:18px}
+.page-head h2{font-size:22px;font-weight:400;letter-spacing:.15em;margin:0}.page-head small{font:9px system-ui,sans-serif;letter-spacing:.2em;color:#b39a71}
+.close-page{border:1px solid #8e7959;background:transparent;padding:8px 12px;color:#ddcba9;font:10px system-ui,sans-serif}
+.map-intro{font-size:12px;line-height:1.8;color:#bfb4a1;margin:0 0 16px}
+.map-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.map-card{position:relative;aspect-ratio: .82;overflow:hidden;border:1px solid #6e5d43;background:#17191b;text-align:left;padding:0}
+.map-card img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.75);transition:transform .5s,filter .5s}.map-card:active img{transform:scale(1.05);filter:brightness(1)}
+.map-card:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#050608eF)}
+.map-card span{position:absolute;z-index:1;left:12px;bottom:12px;font-size:14px;letter-spacing:.12em}.map-card small{display:block;font:8px system-ui,sans-serif;letter-spacing:.14em;color:#c6b18b;margin-top:4px}
+.archive-tabs{display:flex;gap:20px;border-bottom:1px solid var(--line);margin-bottom:15px}.archive-tabs button{padding:10px 0;border:0;border-bottom:2px solid transparent;background:none;color:#a89d8a;font:11px system-ui,sans-serif}.archive-tabs button.active{color:#e3d0aa;border-color:#c7a875}
+.archive-list{font-size:13px;line-height:1.9;color:#d2c7b5}.archive-item{padding:13px 0;border-bottom:1px solid #ffffff13}.archive-item small{display:block;font:9px system-ui,sans-serif;letter-spacing:.15em;color:#b49a70;margin-bottom:3px}.empty{padding:28px 8px;text-align:center;color:#948b7c;font-size:12px;line-height:2}
+.toast{position:absolute;z-index:9;top:calc(env(safe-area-inset-top,0px) + 72px);left:50%;transform:translateX(-50%);padding:9px 14px;background:#171a1deF;border:1px solid #b99a68;color:#e7d4ad;font:10px system-ui,sans-serif;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}.toast.show{opacity:1}
+@media(min-width:700px){.bottom-ui{padding-left:max(24px,calc((100vw - 720px)/2));padding-right:max(24px,calc((100vw - 720px)/2))}.focus-panel{left:50%;right:auto;transform:translateX(-50%);width:min(560px,calc(100% - 40px))}.map-grid{grid-template-columns:repeat(3,1fr)}}
+</style></head>
+<body>
+<section id="intro" class="view active"><div class="intro-frame"><div class="eyebrow">NIGHTMARE LIVE · CASE FILE</div><h1>幸运游轮</h1><div class="intro-sub">欢迎登船</div><button class="enter" id="enter">进入副本</button><p class="intro-meta">INTERACTIVE STORY ARCHIVE<br>CHAPTER 542 — 627</p></div></section>
+<section id="play" class="view">
+ <div class="world-viewport" id="viewport"><div class="world" id="world"><div class="art" id="art"></div><div id="markers"></div></div><div class="scene-grain"></div></div>
+ <header class="topbar"><span class="brandmark">LUCKY CRUISE</span><span class="chaptermark" id="chapter">CH. 542</span><button class="minimal-btn" id="archiveBtn">档案</button></header>
+ <div class="scene-label"><strong id="sceneName">大厅</strong><small id="sceneEn">GRAND ATRIUM</small></div>
+ <div class="bottom-ui" id="bottomUI"><div class="caption"><em id="sceneCount">AREA 01 / 06</em><span id="captionText">轻触画面中的微光，观察周围环境。</span></div><div class="tools"><button class="round-btn" id="mapBtn" aria-label="区域"><span>区域</span></button></div></div>
+ <section class="focus-panel" id="focusPanel"><div class="focus-top"><span class="focus-tag">ENVIRONMENTAL INSPECTION</span><button class="text-action" id="focusClose">返回全景 ×</button></div><h3 class="focus-title" id="focusTitle"></h3><p class="focus-copy" id="focusCopy"></p><div class="focus-actions"><button class="text-action" id="focusBack">继续探索</button><button class="record-action" id="recordBtn">记录观察</button></div></section>
+ <div class="toast" id="toast"></div>
+</section>
+<section id="map" class="view"><div class="page-head"><div><small>SHIP DIRECTORY</small><h2>游轮区域</h2></div><button class="close-page" data-back="play">返回场景</button></div><p class="map-intro">选择一个已开放的区域进入调查。场景中的可调查物件以微光标记。</p><div class="map-grid" id="mapGrid"></div></section>
+<section id="archive" class="view"><div class="page-head"><div><small>PERSONAL ARCHIVE</small><h2>调查档案</h2></div><button class="close-page" data-back="play">返回场景</button></div><div class="archive-tabs"><button class="active" data-tab="observations">观察记录</button><button data-tab="progress">进度</button></div><div id="archiveContent" class="archive-list"></div></section>
 <script>
-const scenes={
-lobby:{name:"赌场大厅",sub:"CASINO ATRIUM",img:"lobby.PNG",spots:[["赌桌与筹码",22,60,"赌桌上的筹码与牌局记录显示，这里刚刚发生过一场不寻常的赌局。","赌局存在异常","赌桌上留下了异常牌局的痕迹。"],["大厅出口",76,69,"尝试离开副本的入口已经失效，原本的退出选项消失。","离船选项消失","副本开放后，离开选项不再可用。"],["二楼回廊",72,29,"二楼区域仍有人活动。赌场大厅并非唯一需要关注的区域。","二楼存在活动","二楼回廊有人活动。"]]},
-deck:{name:"月夜甲板",sub:"MOONLIT DECK",img:"deck.PNG",spots:[["海面漂浮物",48,69,"海面上有尸体漂近游轮，并呈现出明显的侵蚀性。","尸体具有侵蚀性","异常尸体的侵蚀性极强。"],["船舷栏杆",18,49,"船舷附近的异常痕迹说明威胁已经逼近船体。","异常接近船体","威胁已经逼近游轮。"],["甲板通道",80,43,"船舱区域的队伍正在向赌场方向撤离。","队伍向赌场撤离","船舱区域人员向赌场方向撤离。"]]},
-restaurant:{name:"宴会餐厅",sub:"GRAND DINING ROOM",img:"restaurant.PNG",spots:[["宴会长桌",49,62,"餐桌与座次是观察船上人员关系和宴会安排的重要位置。","宴会座次记录","宴会座次可作为后续调查的空间线索。"],["餐具与酒杯",22,74,"杯盏摆放整齐，宴会氛围与副本异常形成强烈反差。","宴会现场","宴会现场已记录。"]]},
-corridor:{name:"红毯走廊",sub:"RED CARPET CORRIDOR",img:"corridor.PNG",spots:[["走廊尽头",51,34,"走廊通向游轮更深处，视线尽头被阴影吞没。","走廊深处","走廊深处仍有待调查区域。"],["墙面装饰",20,58,"华丽装饰掩盖着游轮内部不寻常的压迫感。","游轮内部环境","已记录游轮内部环境。"]]},
-opera:{name:"歌剧院",sub:"THE OPERA HOUSE",img:"opera.PNG",spots:[["舞台",50,47,"舞台是观察剧场空间与人物活动的核心区域。","舞台区域","已记录舞台区域。"],["观众席",23,73,"层层座席形成复杂的视线遮挡。","观众席结构","已记录观众席结构。"]]},
-underground:{name:"地下管道区",sub:"SERVICE TUNNELS",img:"underground.PNG",spots:[["管道接口",51,61,"地下管道区结构复杂，管线交错，需要逐处调查。","地下管道结构","已记录地下管道结构。"],["检修通道",20,39,"狭窄通道通向更深处，视野受到限制。","检修通道","已记录检修通道。"]]}
-};
-const key="lucky-cruise-save-v3";let state={scene:"lobby",clues:[],visited:[],started:false};
-try{state={...state,...JSON.parse(localStorage.getItem(key)||"{}")}}catch(e){}
-const $=id=>document.getElementById(id);function save(){localStorage.setItem(key,JSON.stringify(state))}
-function enter(){state.started=true;save();$("cover").classList.remove("active");$("game").classList.add("active");renderScene()}
-function renderScene(){const s=scenes[state.scene]||scenes.lobby;$("sceneBg").style.backgroundImage='url("assets/backgrounds/'+s.img+'")';$("sceneName").firstChild.textContent=s.name;$("sceneSub").textContent=s.sub;$("hotspots").innerHTML="";s.spots.forEach((p,i)=>{const b=document.createElement("button");b.className="spot";b.style.left=p[1]+"%";b.style.top=p[2]+"%";b.textContent=state.clues.includes(p[4])?"✓ "+p[0]:p[0];b.addEventListener("click",()=>investigate(p));$("hotspots").appendChild(b)});$("chapter").textContent="第542章 · 序幕";$("hint").textContent="点击场景中的调查标记，寻找异常。";document.querySelectorAll("[data-scene]").forEach(b=>b.classList.toggle("active",b.dataset.scene===state.scene))}
-function investigate(p){const found=state.clues.includes(p[4]);$("sheetTitle").textContent=p[3];$("sheetBody").innerHTML="<p>"+p[3]+"</p><p>"+p[3]+"</p><p style='color:#d7bd8d'>"+(found?"这条线索已收录。":"发现可记录的信息。")+"</p>";const btn=document.createElement("button");btn.className="action";btn.textContent=found?"已收录在线索簿":"收录线索";btn.disabled=found;btn.onclick=()=>{state.clues.push(p[4]);save();closeSheet();renderScene();toast("线索已加入线索簿");};$("sheetBody").appendChild(btn);openSheet()}
-function openSheet(){ $("overlay").classList.add("show") }function closeSheet(){$("overlay").classList.remove("show")}
-function toast(t){$("toast").textContent=t;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),1800)}
-function panel(type){if(type==="scenes"){$("sceneDrawer").classList.toggle("show");return}const titles={journal:"线索簿",people:"人物档案",records:"章节记录",save:"本机存档"};$("sheetTitle").textContent=titles[type];const body=$("sheetBody");body.innerHTML="";if(type==="journal"){body.innerHTML=state.clues.length?state.clues.map((x,i)=>'<div class="entry"><small>CLUE '+String(i+1).padStart(2,"0")+'</small>'+x+'</div>').join(""):"<p>尚未收集线索。回到场景，点击调查标记开始探索。</p>"}else if(type==="people"){body.innerHTML='<div class="entry"><small>主要视角</small>温简言</div><div class="entry"><small>相关人物</small>费加洛</div><p>人物资料将按原著章节与视角出现顺序逐步开放。</p>'}else if(type==="records"){body.innerHTML='<div class="entry"><small>CHAPTER 542</small>幸运游轮副本开场。记录已核对的事件与视角顺序。</div><p>当前为开场交互样章，后续章节内容仍需逐章核对接入。</p>'}else{body.innerHTML='<p>进度保存在当前设备浏览器中。</p><p>已收集线索：'+state.clues.length+' 条</p><button class="action" id="saveNow">保存当前进度</button><button class="action" id="reset">重置本机存档</button>';body.querySelector("#saveNow").onclick=()=>{save();toast("进度已保存")};body.querySelector("#reset").onclick=()=>{if(confirm("确定清除本机游戏进度？")){state={scene:"lobby",clues:[],visited:[],started:true};save();renderScene();closeSheet()}}}openSheet()}
-$("start").onclick=enter;$("menuBtn").onclick=()=>panel("journal");$("close").onclick=closeSheet;$("overlay").addEventListener("click",e=>{if(e.target===$("overlay"))closeSheet()});document.querySelectorAll("[data-panel]").forEach(b=>b.onclick=()=>panel(b.dataset.panel));Object.keys(scenes).forEach(id=>{const b=document.createElement("button");b.textContent=scenes[id].name;b.dataset.scene=id;b.onclick=()=>{state.scene=id;save();renderScene();$("sceneDrawer").classList.remove("show")};$("sceneDrawer").appendChild(b)});if(state.started)enter();
+const scenes=[
+{id:"lobby",name:"中央大厅",en:"GRAND ATRIUM",img:"lobby.PNG",caption:"穹顶下的水晶灯映亮旋转楼梯，光线落在深色大理石地面。",objects:[
+{title:"水晶吊灯",x:49,y:19,copy:"层层垂落的水晶折射出暖金色光线。吊灯悬在大厅中央，几乎占据了整个穹顶的视觉中心。"},
+{title:"旋转楼梯",x:77,y:57,copy:"深红色地毯沿着弧形阶梯向上延伸，金色栏杆绕过二层回廊。"},
+{title:"钢琴",x:49,y:83,copy:"大厅一侧摆着一架黑色钢琴，琴盖合拢，漆面映出周围灯光。"},
+{title:"花艺",x:12,y:76,copy:"入口附近的花艺装饰色彩浓重，与大厅冷硬的石材形成对比。"}
+]},
+{id:"deck",name:"月夜甲板",en:"MOONLIT DECK",img:"deck.PNG",caption:"海风掠过湿润的甲板，月光在海面与木地板上留下冷白色反光。",objects:[
+{title:"月亮与海面",x:37,y:31,copy:"月亮悬在海平线之上，云层被照亮。海面上的光带随着波浪轻轻晃动。"},
+{title:"救生圈",x:12,y:55,copy:"红白相间的救生圈固定在船舷栏杆旁，表面沾着细密水珠。"},
+{title:"船舷灯",x:79,y:53,copy:"暖色壁灯照亮靠近船舱的一侧，灯光落在湿漉漉的木质地板上。"},
+{title:"甲板长椅",x:83,y:65,copy:"长椅靠近船舱外墙摆放，座面反射出一层微弱的光。"}
+]},
+{id:"restaurant",name:"宴会餐厅",en:"GRAND DINING ROOM",img:"restaurant.PNG",caption:"餐桌、鲜花与水晶吊灯构成一场精心布置的宴会。",objects:[
+{title:"主吊灯",x:40,y:20,copy:"水晶吊灯从雕花天花板垂下，暖色光线铺满餐厅中央。"},
+{title:"临窗餐桌",x:19,y:58,copy:"靠窗的餐桌正对着夜色，玻璃窗映出室内灯光与桌面轮廓。"},
+{title:"桌面餐具",x:78,y:82,copy:"刀叉、餐盘与酒杯依照宴会礼仪摆放，桌布平整，没有明显凌乱。"},
+{title:"二层回廊",x:75,y:43,copy:"餐厅上方有一圈二层空间，栏杆与立柱延续了整艘游轮华丽的装饰风格。"}
+]},
+{id:"corridor",name:"红毯走廊",en:"RED CARPET CORRIDOR",img:"corridor.PNG",caption:"红毯沿着长廊延伸，壁灯将两侧墙面照得明暗交错。",objects:[
+{title:"走廊尽头",x:51,y:54,copy:"视线沿着红毯一路延伸，尽头的门廊隐在较暗的光线里。"},
+{title:"壁灯",x:80,y:37,copy:"暖色壁灯在墙面投下局部光晕，走廊深处的灯光逐渐变弱。"},
+{title:"装饰画",x:13,y:33,copy:"深色画框嵌在墙面装饰板之间，画面内容在当前距离下难以辨认。"},
+{title:"花瓶与边柜",x:19,y:47,copy:"边柜上摆放着花瓶，花枝在灯光下形成细碎的影子。"}
+]},
+{id:"opera",name:"歌剧院",en:"THE OPERA HOUSE",img:"opera.PNG",caption:"厚重的红色帷幕垂在舞台后方，空荡的观众席朝向中央。",objects:[
+{title:"舞台帷幕",x:50,y:51,copy:"深红色帷幕遮住舞台后方，金色边饰沿着帘幕轮廓延伸。"},
+{title:"黑色钢琴",x:48,y:70,copy:"一架黑色三角钢琴停在舞台中央偏左的位置，琴凳紧挨着琴身。"},
+{title:"水晶吊灯",x:50,y:17,copy:"吊灯位于剧院穹顶中心，灯光向下照亮舞台与观众席。"},
+{title:"观众席",x:52,y:85,copy:"一排排红色座椅面向舞台，前后排之间留有狭窄的通道。"}
+]},
+{id:"underground",name:"地下管道区",en:"SERVICE CORRIDOR",img:"underground.PNG",caption:"裸露管线沿着低矮天花板延伸，地面潮湿，红色警示灯仍亮着。",objects:[
+{title:"顶部管道",x:52,y:23,copy:"粗细不同的金属管线交错延伸，表面有水汽与暗色锈迹。"},
+{title:"红色警示灯",x:16,y:41,copy:"墙面上的红色灯罩发出微弱光线，在湿冷的金属墙面上留下红色反光。"},
+{title:"控制箱",x:24,y:57,copy:"墙边排列着金属控制箱，箱门与管线连接在一起。"},
+{title:"积水地面",x:49,y:81,copy:"地面有一层浅水，顶灯与红色警示灯的倒影在水面上交错。"}
+]}
+];
+const storeKey="lucky-cruise-v4";let state={scene:"lobby",observations:[],started:false};try{state={...state,...JSON.parse(localStorage.getItem(storeKey)||"{}")}}catch(e){}
+const el=id=>document.getElementById(id);let activeObject=null;let archiveTab="observations";
+function persist(){try{localStorage.setItem(storeKey,JSON.stringify(state))}catch(e){}}
+function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id))}
+function current(){return scenes.find(s=>s.id===state.scene)||scenes[0]}
+function enterGame(){state.started=true;persist();showView("play");renderScene()}
+function renderScene(){const s=current();el("art").style.backgroundImage='url("assets/backgrounds/'+s.img+'")';el("sceneName").textContent=s.name;el("sceneEn").textContent=s.en;el("sceneCount").textContent="AREA "+String(scenes.indexOf(s)+1).padStart(2,"0")+" / 06";el("captionText").textContent=s.caption;el("chapter").textContent="CH. 542";el("markers").innerHTML="";
+s.objects.forEach((o,i)=>{const b=document.createElement("button");b.className="marker"+(state.observations.includes(s.id+":"+i)?" seen":"");b.style.setProperty("--x",o.x+"%");b.style.setProperty("--y",o.y+"%");b.setAttribute("aria-label","观察："+o.title);b.onclick=()=>inspect(o,i);el("markers").appendChild(b)});resetFocus()}
+function inspect(o,i){activeObject={...o,index:i};const vp=el("viewport"),rect=vp.getBoundingClientRect(),scale=2.05,px=rect.width*o.x/100,py=rect.height*o.y/100;const tx=rect.width/2-px*scale,ty=rect.height/2-py*scale;el("world").style.transform="translate3d("+tx+"px,"+ty+"px,0) scale("+scale+")";el("focusTitle").textContent=o.title;el("focusCopy").textContent=o.copy;const key=state.scene+":"+i;const seen=state.observations.includes(key);el("recordBtn").textContent=seen?"已记录":"记录观察";el("recordBtn").disabled=seen;el("recordBtn").style.opacity=seen?".5":"1";el("focusPanel").classList.add("show");el("bottomUI").style.opacity="0";el("bottomUI").style.pointerEvents="none"}
+function resetFocus(){el("world").style.transform="translate3d(0,0,0) scale(1)";el("focusPanel").classList.remove("show");el("bottomUI").style.opacity="1";el("bottomUI").style.pointerEvents="auto";activeObject=null}
+function recordObservation(){if(!activeObject)return;const k=state.scene+":"+activeObject.index;if(!state.observations.includes(k)){state.observations.push(k);persist();toast("已加入观察记录");el("recordBtn").textContent="已记录";el("recordBtn").disabled=true;el("recordBtn").style.opacity=".5";const marker=el("markers").children[activeObject.index];if(marker)marker.classList.add("seen")}}
+function renderMap(){el("mapGrid").innerHTML="";scenes.forEach(s=>{const b=document.createElement("button");b.className="map-card";b.innerHTML='<img src="assets/backgrounds/'+s.img+'" alt=""><span>'+s.name+'<small>'+s.en+'</small></span>';b.onclick=()=>{state.scene=s.id;persist();showView("play");renderScene()};el("mapGrid").appendChild(b)})}
+function renderArchive(tab){archiveTab=tab;document.querySelectorAll("[data-tab]").forEach(b=>b.classList.toggle("active",b.dataset.tab===tab));const c=el("archiveContent");if(tab==="observations"){if(!state.observations.length){c.innerHTML='<div class="empty">尚无观察记录。<br>返回场景，留意画面中的微光。</div>';return}c.innerHTML=state.observations.map(k=>{const [sid,idx]=k.split(":");const s=scenes.find(x=>x.id===sid),o=s&&s.objects[Number(idx)];return o?'<div class="archive-item"><small>'+s.name+' / ENVIRONMENT NOTE</small>'+o.title+'<br><span style="color:#aaa18f;font-size:12px">'+o.copy+'</span></div>':""}).join("")}else{c.innerHTML='<div class="archive-item"><small>当前区域</small>'+current().name+'</div><div class="archive-item"><small>已记录观察</small>'+state.observations.length+' / '+scenes.reduce((n,s)=>n+s.objects.length,0)+'</div><div class="archive-item"><small>故事进度</small>第542章开场界面样片。第542—627章的原著章节与视角内容仍需逐章校核接入。</div><button class="record-action" id="clearSave" style="margin-top:18px">清除本机进度</button>';const clear=el("clearSave");clear.onclick=()=>{if(confirm("确定清除本机观察记录？")){state={scene:"lobby",observations:[],started:true};persist();renderScene();renderArchive("progress");toast("本机进度已清除")}}}}
+function toast(t){el("toast").textContent=t;el("toast").classList.add("show");setTimeout(()=>el("toast").classList.remove("show"),1700)}
+el("enter").onclick=enterGame;el("mapBtn").onclick=()=>{renderMap();showView("map")};el("archiveBtn").onclick=()=>{renderArchive("observations");showView("archive")};el("focusClose").onclick=resetFocus;el("focusBack").onclick=resetFocus;el("recordBtn").onclick=recordObservation;
+document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>showView(b.dataset.back));document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>renderArchive(b.dataset.tab));
+if(state.started){showView("play");renderScene()}else{showView("intro")}
 </script></body></html>
