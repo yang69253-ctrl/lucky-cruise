@@ -19,7 +19,16 @@ button{font:inherit;color:inherit}.app{max-width:680px;min-height:100svh;margin:
 .footer{margin-top:auto;padding:18px 0 12px;text-align:center;font:10px system-ui,sans-serif;color:#746e65;letter-spacing:.12em}.nav{display:flex;gap:8px;margin:8px 0 0}.nav button{flex:1;background:transparent;border:1px solid #514638;padding:10px;color:#b8aa91;font:11px system-ui,sans-serif}.nav button.active{background:#342d23;color:#e9d5ad;border-color:#92764c}
 .modal{position:fixed;inset:0;background:#000b;display:none;align-items:flex-end;justify-content:center;padding:16px;z-index:5}.modal.show{display:flex}.sheet{width:min(100%,640px);border:1px solid #806b4a;background:#171919;padding:20px;box-shadow:0 0 60px #000}.sheet h2{font-weight:500;color:#e0c28e;margin:0 0 10px}.sheet p{font-size:14px;line-height:1.9;color:#d2ccc1}.close{margin-top:10px;width:100%;padding:12px;background:#30291f;border:1px solid #88714c;color:#e9d4ad}
 .hero{background-image:linear-gradient(0deg,#080b0edb,transparent 70%),url("assets/backgrounds/lobby.PNG");background-size:cover;background-position:center 48%}.hero:before{background:linear-gradient(0deg,#080b0eeb 0%,#080b0e22 58%,#080b0e33 100%)}.moon,.horizon,.ship{display:none}
-.scene-picker{display:flex;gap:7px;overflow-x:auto;padding:3px 0 10px;scrollbar-width:thin}.scene-picker button{flex:0 0 auto;border:1px solid #766044;background:#191a19;color:#cbbb9e;padding:8px 11px;font:11px system-ui,sans-serif;white-space:nowrap}.scene-picker button.active{background:#3a3022;border-color:#c6a36a;color:#f0d7a9}.scene-note{font:10px system-ui,sans-serif;color:#928777;letter-spacing:.08em;margin:0 0 8px}
+
+.hero{height:46vh;min-height:330px;max-height:520px;margin:14px 0 10px;isolation:isolate}
+.hotspot-layer{position:absolute;inset:0;z-index:3}
+.hotspot{position:absolute;transform:translate(-50%,-50%);border:1px solid #f0d7a9;background:#17130dc9;color:#f2dfb9;border-radius:30px;padding:8px 11px;font:11px system-ui,sans-serif;box-shadow:0 0 0 5px #d5b98722,0 4px 16px #0009;white-space:nowrap;cursor:pointer;animation:glow 2.4s infinite}
+.hotspot:before{content:"";display:inline-block;width:6px;height:6px;background:#e8c98f;border-radius:50%;margin-right:6px;box-shadow:0 0 9px #ffe0a0}
+@keyframes glow{50%{box-shadow:0 0 0 9px #d5b98712,0 4px 16px #0009}}
+.scene-caption{position:absolute;z-index:4;right:12px;top:12px;padding:6px 9px;background:#080b0dcc;border:1px solid #b99a6a66;color:#e6d0a9;font:10px system-ui,sans-serif;letter-spacing:.12em}
+.scene-switch{display:flex;gap:7px;overflow-x:auto;padding:5px 0 9px}.scene-switch button{flex:0 0 auto;border:1px solid #6d5b40;background:#171919;color:#cbb995;padding:7px 10px;font:10px system-ui,sans-serif}.scene-switch button.active{background:#443725;border-color:#c6a36a;color:#f3d9a8}
+.scene-instruction{font:11px system-ui,sans-serif;color:#b7a88d;margin:0 0 7px}
+
 @media(min-width:600px){.app{padding-left:28px;padding-right:28px}.hero{height:290px}}
 </style>
 </head>
@@ -27,12 +36,12 @@ button{font:inherit;color:inherit}.app{max-width:680px;min-height:100svh;margin:
 <main class="app">
 <header class="top"><span class="brand">NIGHTMARE ARCHIVE</span><span class="chapter" id="chapterNo">CASE 01 · 序幕</span></header>
 <section class="hero" aria-label="夜色中的游轮">
-<div class="moon"></div><div class="horizon"></div><div class="ship"></div>
+<div class="moon"></div><div class="horizon"></div><div class="ship"></div><div class="scene-caption" id="sceneCaption">赌场大厅 · 可调查区域</div><div class="hotspot-layer" id="hotspots"></div>
 <div class="hero-title"><div class="eyebrow">THE LUCKY CRUISE</div><h1>幸运游轮</h1><p>一场无法按下退出键的航行</p></div>
 </section>
-<div class="scene-note">场景预览 · 点击切换六处游轮场景</div>
-<nav class="scene-picker" aria-label="场景切换">
-<button class="active" data-scene="lobby">豪华大厅</button><button data-scene="deck">月夜甲板</button><button data-scene="restaurant">宴会餐厅</button><button data-scene="corridor">红毯走廊</button><button data-scene="opera">歌剧院</button><button data-scene="underground">地下管道区</button>
+<p class="scene-instruction">点击场景中浮现的调查标记，检查物件与环境，收集关键线索。</p>
+<nav class="scene-switch" aria-label="前往其他场景">
+<button class="active" data-scene="lobby">赌场大厅</button><button data-scene="deck">月夜甲板</button><button data-scene="restaurant">宴会餐厅</button><button data-scene="corridor">红毯走廊</button><button data-scene="opera">歌剧院</button><button data-scene="underground">地下管道区</button>
 </nav>
 <div class="section-label">当前记录 · 第542章起始段落</div>
 <section class="story" id="story">
@@ -69,13 +78,61 @@ let state={...defaultState};
 try{const raw=localStorage.getItem(saveKey);if(raw)state={...defaultState,...JSON.parse(raw)}}catch(e){}
 const modal=document.getElementById("modal"),hero=document.querySelector(".hero");
 const sceneImages={lobby:"lobby.PNG",deck:"deck.PNG",restaurant:"restaurant.PNG",corridor:"corridor.PNG",opera:"opera.PNG",underground:"underground.PNG"};
+const sceneNames={lobby:"赌场大厅",deck:"月夜甲板",restaurant:"宴会餐厅",corridor:"红毯走廊",opera:"歌剧院",underground:"地下管道区"};
+const hotspotsByScene={
+ lobby:[
+  ["赌桌与筹码",22,61,"赌场赌桌","赌桌上的筹码与牌局记录显示，这里刚刚发生过一场不寻常的赌局。","赌局存在异常","rigged-game"],
+  ["大厅出口",76,70,"离开选项","尝试离开副本的入口已经失效，界面不再提供退出选项。","离船选项消失","exit-option"],
+  ["二楼回廊",73,29,"二楼区域","二楼仍有人活动，赌场大厅并非唯一需要关注的区域。","二楼存在活动","upper-floor"]
+ ],
+ deck:[
+  ["海面漂浮物",48,72,"海面异常","海面上有尸体漂近游轮，呈现出明显的侵蚀性。","尸体具有侵蚀性","corrosive-corpses"],
+  ["船舷栏杆",18,51,"船舷痕迹","船舷附近留有异常痕迹，说明威胁已经逼近船体。","异常接近船体","ship-threat"],
+  ["甲板通道",79,42,"撤离方向","船舱区域的人正在向赌场方向撤离。","队伍向赌场撤离","retreat"]
+ ],
+ restaurant:[
+  ["宴会长桌",49,62,"宴会长桌","餐桌与座次是观察船上人员关系和宴会安排的重要位置。","宴会座次记录","banquet"],
+  ["餐具与酒杯",23,74,"餐具","杯盏摆放整齐，但宴会氛围与副本异常形成强烈反差。","宴会现场","dining"],
+  ["侧门",83,42,"侧门","侧门连接餐厅外部通道，可作为观察人员进出的视点。","餐厅侧门","side-door"]
+ ],
+ corridor:[
+  ["红毯尽头",51,35,"走廊尽头","走廊通向游轮更深处，视线尽头被阴影吞没。","走廊深处","corridor-end"],
+  ["墙面装饰",21,58,"墙面装饰","华丽装饰掩盖着游轮内部不寻常的压迫感。","游轮内部环境","interior"],
+  ["门牌",79,70,"房门","门牌与房间位置可用于记录空间关系，后续章节再核对具体信息。","房间位置待核实","room"]
+ ],
+ opera:[
+  ["舞台",50,48,"歌剧舞台","舞台是观察剧场空间与人物活动的核心区域。","舞台区域","stage"],
+  ["观众席",23,74,"观众席","层层座席形成复杂的视线遮挡。","观众席结构","seats"],
+  ["侧幕",82,40,"侧幕通道","侧幕后方连接舞台侧面的通道。","侧幕通道","wing"]
+ ],
+ underground:[
+  ["管道接口",51,62,"管道接口","地下管道区结构复杂，管线交错，需要逐处调查。","地下管道结构","pipes"],
+  ["检修通道",20,40,"检修通道","狭窄通道通向更深处，视野受到限制。","检修通道","maintenance"],
+  ["积水区域",81,77,"地面积水","积水反射出微弱光线，周围环境需要进一步核查。","地下积水","water"]
+ ]
+};
 function setBackdrop(id){
- const file=sceneImages[id]||sceneImages.lobby;
- hero.style.backgroundImage='linear-gradient(0deg,#080b0eeb 0%,#080b0e22 58%,#080b0e33 100%),url("assets/backgrounds/'+file+'")';
- document.querySelectorAll("[data-scene]").forEach(b=>b.classList.toggle("active",b.dataset.scene===id));
+ const scene=sceneImages[id]?id:"lobby",file=sceneImages[scene];
+ hero.style.backgroundImage='linear-gradient(0deg,#080b0e9c 0%,#080b0e12 50%,#080b0e22 100%),url("assets/backgrounds/'+file+'")';
+ document.getElementById("sceneCaption").textContent=sceneNames[scene]+" · 可调查区域";
+ document.querySelectorAll("[data-scene]").forEach(x=>x.classList.toggle("active",x.dataset.scene===scene));
+ const layer=document.getElementById("hotspots");layer.innerHTML="";
+ (hotspotsByScene[scene]||[]).forEach((p,i)=>{
+  const btn=document.createElement("button");btn.className="hotspot";btn.style.left=p[1]+"%";btn.style.top=p[2]+"%";btn.textContent=p[0];
+  btn.addEventListener("click",()=>openHotspot(scene,p));layer.appendChild(btn);
+ });
+ state.lastScene=scene;persist();
 }
-document.querySelectorAll("[data-scene]").forEach(b=>b.addEventListener("click",()=>setBackdrop(b.dataset.scene)));
-setBackdrop("lobby");
+function openHotspot(scene,p){
+ const id=p[6],already=state.clues.includes(id);
+ document.getElementById("modalTitle").textContent=p[3];
+ document.getElementById("modalText").textContent=p[4]+"\n\n调查记录："+p[5]+"。"+(already?"（已收录在线索簿）":"");
+ const old=document.getElementById("investigateAction");if(old)old.remove();
+ const action=document.createElement("button");action.id="investigateAction";action.className="close";action.textContent=already?"线索已收录":"收录调查线索";
+ action.addEventListener("click",()=>{if(!state.clues.includes(id))state.clues.push(id);state.seen=[...new Set([...state.seen,scene])];persist();render();document.getElementById("modalText").textContent=p[4]+"\n\n已收录线索："+p[5]+"。";action.textContent="已收录在线索簿";});
+ document.querySelector(".sheet").insertBefore(action,document.getElementById("closeModal"));modal.classList.add("show");
+}
+document.querySelectorAll("[data-scene]").forEach(x=>x.addEventListener("click",()=>setBackdrop(x.dataset.scene)));
 const clueNames=()=>state.clues.map(id=>Object.values(sceneData).find(s=>s.clue.id===id)?.clue.name).filter(Boolean);
 function persist(){try{localStorage.setItem(saveKey,JSON.stringify(state));return true}catch(e){return false}}
 function render(){
