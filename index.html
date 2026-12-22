@@ -10,7 +10,7 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#30302b 0,#17191a 42%,#0b0e11 100%);color:#eee9df;font-family:"Songti SC","Noto Serif SC",serif;min-height:100vh}
 button{font:inherit;color:inherit}.app{max-width:680px;min-height:100svh;margin:auto;display:flex;flex-direction:column;padding:env(safe-area-inset-top) 18px env(safe-area-inset-bottom);position:relative;overflow:hidden}
 .top{display:flex;justify-content:space-between;align-items:center;padding:18px 2px 14px;border-bottom:1px solid #79644855;font:11px/1.4 system-ui,sans-serif;letter-spacing:.18em;color:#c3ad88}.brand{font-size:10px;opacity:.8}.chapter{color:#e1c99f}
-.hero{height:33vh;min-height:210px;max-height:310px;margin:20px 0 16px;position:relative;overflow:hidden;border:1px solid #92734a55;background-color:#15191c;background-image:linear-gradient(0deg,#080b0ee8 0%,#080b0e22 70%),url('assets/backgrounds/01_luxury_atrium.webp');background-position:center;background-size:cover;box-shadow:0 15px 40px #0008;transition:background-image .25s ease}
+.hero{height:33vh;min-height:210px;max-height:310px;margin:20px 0 16px;position:relative;overflow:hidden;border:1px solid #92734a55;background-color:#15191c;background-image:radial-gradient(ellipse at 70% 25%,#7c684522,transparent 30%),linear-gradient(135deg,#33302b 0%,#161a1d 48%,#090c10 100%);background-position:center;background-size:cover;box-shadow:0 15px 40px #0008;transition:background-image .25s ease}
 .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 35%,#d2b17a22,transparent 52%),linear-gradient(0deg,#080b0edb,transparent 70%);}.horizon{position:absolute;left:-10%;right:-10%;bottom:25%;height:1px;background:#b99a6a88;box-shadow:0 0 22px 5px #b99a6a22}.moon{position:absolute;right:18%;top:18%;width:54px;height:54px;border-radius:50%;background:#c6b48b;opacity:.65;box-shadow:0 0 40px 10px #c9b38b33}.ship{position:absolute;bottom:24%;left:10%;width:80%;height:24%;background:linear-gradient(180deg,#33302b,#0d1114);clip-path:polygon(0 0,100% 0,87% 68%,15% 68%);border-top:2px solid #9a8058}.ship:after{content:"";position:absolute;left:20%;top:-34%;width:48%;height:36%;background:#272725;clip-path:polygon(8% 100%,8% 20%,90% 20%,90% 100%);border-top:1px solid #927c5c}
 .hero-title{position:absolute;left:20px;bottom:18px;z-index:2}.eyebrow{font:10px system-ui,sans-serif;letter-spacing:.3em;color:#d5b987}.hero h1{font-size:clamp(28px,8vw,42px);font-weight:500;letter-spacing:.18em;margin:7px 0 3px}.hero p{font:11px system-ui,sans-serif;color:#b8afa1;letter-spacing:.12em;margin:0}
 .section-label{font:10px system-ui,sans-serif;letter-spacing:.22em;color:#c5a979;margin:12px 0}.story{font-size:15px;line-height:2;letter-spacing:.035em;color:#e0dbd1}.story p{margin:0 0 12px}.rule{border-left:2px solid var(--gold);padding:2px 0 2px 13px;color:#cfc3ad;font-size:13px;line-height:1.8;margin:16px 0}
@@ -51,27 +51,62 @@ button{font:inherit;color:inherit}.app{max-width:680px;min-height:100svh;margin:
 </main>
 <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="sheet"><h2 id="modalTitle"></h2><p id="modalText"></p><button class="close" id="closeModal">返回调查</button></div></div>
 <script>
-const details={
-casino:["赌场大厅","副本突然开放后，赌场大厅中的主播发现离开副本的选项消失。二楼区域也出现了关键人物活动。本条记录只整理已核对的开场信息。"],
-sea:["船舱与海面","海面漂浮尸体靠近游轮并登船。尸体具有强烈侵蚀性，常规防护难以应对，相关队伍因此向赌场方向撤离。"],
-people:["人物与视角","本段出现多组人物视角：赌场区域的主播与梅斯维斯、温简言和费加洛，以及船舱区域的苏成、绅士、陈默、闻雅、常飞羽、玛琪、季观、孔卫、陈澄等。后续将按原著顺序继续核对视角切换。"],
-timeline:["事件脉络","当前进度位于副本开场。已记录的并行信息包括：赌场出口异常、海面尸体威胁、船舱队伍撤离，以及温简言与费加洛之间围绕赌局和任务的交锋。"]
+const sceneData={
+ casino:{title:"赌场大厅",subtitle:"副本异常",text:"副本突然开放后，赌场大厅中的主播发现离开副本的选项消失。二楼区域也出现了关键人物活动。",clue:{id:"exit-option",name:"离船选项消失",desc:"副本开放后，原有的离开选项不再可用。"}},
+ sea:{title:"船舱与海面",subtitle:"异常威胁",text:"海面漂浮尸体靠近游轮并登船，展现出强烈侵蚀性。船舱区域的队伍因此向赌场方向撤离。",clue:{id:"corrosive-corpses",name:"尸体具有侵蚀性",desc:"异常尸体的侵蚀性极强，常规防护难以应对。"}},
+ people:{title:"人物与视角",subtitle:"多线并行",text:"开场涉及赌场区域、温简言与费加洛，以及船舱区域的多组人物。当前资料仅记录已核实的开场人物，不把并行线擅自重排。",clue:{id:"parallel-viewpoints",name:"多组视角并行",desc:"原著在开场段落中切换不同人物与地点，游戏将按原文顺序呈现。"}},
+ timeline:{title:"事件脉络",subtitle:"开场记录",text:"目前已核对的开场信息包括出口异常、海面尸体威胁、船舱队伍撤离，以及温简言与费加洛围绕任务和赌局的交锋。",clue:{id:"rigged-game",name:"赌局存在异常",desc:"温简言识别出赌局中存在人为操控。"}}
 };
-const sceneBackgrounds={casino:"01_luxury_atrium.webp",sea:"02_moonlit_deck.webp",people:"03_dining_room.webp",timeline:"04_red_carpet_corridor.webp"};
-const hero=document.querySelector('.hero');
-document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{const file=sceneBackgrounds[b.dataset.open];if(file)hero.style.backgroundImage=`linear-gradient(0deg,#080b0ee8 0%,#080b0e22 70%),url('assets/backgrounds/${file}')`;}));
-const modal=document.getElementById("modal");
-document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>{const d=details[b.dataset.open];document.getElementById("modalTitle").textContent=d[0];document.getElementById("modalText").textContent=d[1];modal.classList.add("show");}));
+const saveKey="lucky-cruise-save-v2";
+const defaultState={chapter:542,seen:[],clues:[],lastScene:null};
+let state={...defaultState};
+try{const raw=localStorage.getItem(saveKey);if(raw)state={...defaultState,...JSON.parse(raw)}}catch(e){}
+const modal=document.getElementById("modal"),hero=document.querySelector(".hero");
+const clueNames=()=>state.clues.map(id=>Object.values(sceneData).find(s=>s.clue.id===id)?.clue.name).filter(Boolean);
+function persist(){try{localStorage.setItem(saveKey,JSON.stringify(state));return true}catch(e){return false}}
+function render(){
+ const box=document.getElementById("clues");
+ const names=clueNames();
+ box.innerHTML=names.length?names.map(n=>'<span class="clue"></span>').join(""):'<span class="clue">尚未调查</span>';
+ [...box.children].forEach((el,i)=>el.textContent=names[i]);
+ document.getElementById("chapterNo").textContent="CASE 01 · 第"+state.chapter+"章";
+}
+function openScene(id){
+ const s=sceneData[id];if(!s)return;
+ state.lastScene=id;state.seen=[...new Set([...state.seen,id])];
+ document.getElementById("modalTitle").textContent=s.title;
+ document.getElementById("modalText").textContent=s.text;
+ const old=document.getElementById("investigateAction");if(old)old.remove();
+ const action=document.createElement("button");action.id="investigateAction";action.className="close";action.textContent=state.clues.includes(s.clue.id)?"已记录线索 · 再次查看":"记录线索";
+ action.addEventListener("click",()=>{
+  if(!state.clues.includes(s.clue.id))state.clues.push(s.clue.id);
+  persist();render();
+  document.getElementById("modalText").textContent=s.text+"\n\n线索："+s.clue.name+"。"+s.clue.desc;
+  action.textContent="已记录线索";
+ });
+ document.querySelector(".sheet").insertBefore(action,document.getElementById("closeModal"));
+ modal.classList.add("show");persist();
+}
+document.querySelectorAll("[data-open]").forEach(b=>b.addEventListener("click",()=>openScene(b.dataset.open)));
 document.getElementById("closeModal").addEventListener("click",()=>modal.classList.remove("show"));
 modal.addEventListener("click",e=>{if(e.target===modal)modal.classList.remove("show")});
-const key="lucky-cruise-save-v1";
 document.querySelectorAll("[data-tab]").forEach(b=>b.addEventListener("click",()=>{
-document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));
-if(b.dataset.tab==="save"){localStorage.setItem(key,JSON.stringify({chapter:542,seen:true}));document.getElementById("recordPanel").querySelector("h2").textContent="进度已保存";document.getElementById("recordPanel").querySelector(".clues").innerHTML='<span class="clue">本机存档已更新</span><span class="clue">当前记录：第542章开场</span>';}
-if(b.dataset.tab==="journal"){document.getElementById("recordPanel").querySelector("h2").textContent="线索簿";document.getElementById("recordPanel").querySelector(".clues").innerHTML='<span class="clue">出口选项消失</span><span class="clue">尸体侵蚀性异常</span><span class="clue">撤离方向：赌场</span><span class="clue">赌局存在异常</span>';}
-if(b.dataset.tab==="explore"){document.getElementById("recordPanel").querySelector("h2").textContent="已收集的线索";document.getElementById("recordPanel").querySelector(".clues").innerHTML='<span class="clue">副本出口消失</span><span class="clue">海面尸体具有侵蚀性</span><span class="clue">赌场可能是突破口</span>';}
+ document.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("active",x===b));
+ const panel=document.getElementById("recordPanel"),heading=panel.querySelector("h2"),box=document.getElementById("clues");
+ if(b.dataset.tab==="save"){
+  const ok=persist();heading.textContent=ok?"进度已保存":"保存失败";
+  box.innerHTML='<span class="clue">'+(ok?"本机存档已更新":"浏览器存储不可用")+'</span><span class="clue">已调查 '+state.seen.length+' 个场景</span><span class="clue">已收集 '+state.clues.length+' 条线索</span>';
+ }else if(b.dataset.tab==="journal"){
+  heading.textContent="线索簿";
+  const entries=Object.values(sceneData).filter(s=>state.clues.includes(s.clue.id)).map(s=>s.clue.name);
+  box.innerHTML=entries.length?entries.map(()=>'<span class="clue"></span>').join(""):'<span class="clue">尚未收集线索</span>';
+  [...box.children].forEach((el,i)=>{if(entries[i])el.textContent=entries[i]});
+ }else{
+  heading.textContent="已收集的线索";render();
+ }
 }));
-if(localStorage.getItem(key)){document.getElementById("recordPanel").querySelector("h2").textContent="已读取本机存档";document.getElementById("recordPanel").querySelector(".clues").innerHTML='<span class="clue">当前记录：第542章开场</span><span class="clue">存档可用</span>';}
+if(localStorage.getItem(saveKey)){document.getElementById("recordPanel").querySelector("h2").textContent="已读取本机存档"}
+render();
 </script>
 </body>
 </html>
