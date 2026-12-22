@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "project": {
+    "title": "幸运游轮",
+    "sourceWork": "欢迎进入梦魇直播间",
+    "chapterRange": {
+      "start": 542,
+      "end": 627
+    },
+    "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
+  },
+  "contentStatus": "partial",
+  "segments": [
+    {
+      "id": "ch542-opening",
+      "chapter": 542,
+      "status": "verified-opening-only",
+      "viewpointSequence": [
+        "casino-floor",
+        "live-square",
+        "ship-cabin",
+        "casino-upper-floor"
+      ],
+      "title": "副本突然开启",
+      "summary": "幸运游轮副本突然开放，赌场大厅中的主播发现无法离船。与此同时，船舱区域出现异常尸体并带来强烈侵蚀威胁，相关队伍开始向赌场方向撤离。另一条视角线中，温简言与费加洛之间围绕雇主、任务和赌局异常展开交锋。",
+      "investigation": [
+        {
+          "id": "exit-option",
+          "label": "离船选项消失",
+          "category": "environment",
+          "summary": "副本开放后，主播无法通过原有选项离开游轮。"
+        },
+        {
+          "id": "corrosive-corpses",
+          "label": "海面尸体的侵蚀性",
+          "category": "threat",
+          "summary": "靠近游轮的尸体具有强烈侵蚀性，常规防护难以应对。"
+        },
+        {
+          "id": "casino-as-refuge",
+          "label": "队伍向赌场撤离",
+          "category": "event",
+          "summary": "船舱区域的队伍将赌场视为可能的突破方向。"
+        },
+        {
+          "id": "rigged-game",
+          "label": "赌局异常",
+          "category": "人物行动",
+          "summary": "温简言识别出赌局中存在人为操控，并与费加洛交涉。"
+        }
+      ],
+      "notes": [
+        "本数据只覆盖第542章开场已核对部分，不代表整章完成。",
+        "原著存在并行视角；正式内容必须逐段按原文顺序记录，不能仅凭本字段推定完整章节顺序。",
+        "尚未核实的细节不得补写。"
+      ]
+    }
+  ]
+}
