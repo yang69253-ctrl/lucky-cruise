@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-546-partial-542",
+  "contentStatus": "verified-through-chapter-551-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -267,8 +267,276 @@
       "notes": [
         "温简言如何具体反制荷官作弊的细节，后续章节需结合原文继续核实；本章只记录已明确揭示的规则与结果。"
       ]
+    },
+    {
+      "id": "ch547-dice-truth-and-pass",
+      "chapter": 547,
+      "status": "verified",
+      "title": "人骰真相与负三层通行证",
+      "viewpointSequence": [
+        "casino-after-no8-game",
+        "counter-exchange",
+        "descent-to-minus-three"
+      ],
+      "summary": "祁潜向众人解释人骰机制：赌桌上的失败标记累积到阈值，或输光积分且不借贷，都会使主播变成受荷官操控的骰子。祁潜通过冻结部分积分、控制失败次数并借助童谣的灵媒能力设计脱身，但信息传递环节出现偏差。温简言补上推理并救回祁潜，随后获得祁潜交出的团体负三层通行证。进入负三层后，温简言短暂看见异常黑影与腐水脚印，玛琪及时将他拉回。",
+      "events": [
+        "祁潜解释黑色骰子由赌局失败者转化而来，荷官可操纵这些骰子影响点数。",
+        "祁潜说明自己冻结部分积分、控制失败局数，试图借童谣传递信息破局。",
+        "温简言推断标记不可逆，指出仅靠继续赌博无法解决问题，并揭示祁潜的计划。",
+        "祁潜以揭穿荷官作弊所得的团体通行证作为报酬交给温简言。",
+        "团队进入负三层，温简言短暂感知到黑暗中的异常存在，玛琪将其拉回。"
+      ],
+      "investigation": [
+        {
+          "id": "human-dice-threshold",
+          "label": "人骰转化条件",
+          "category": "rule",
+          "summary": "赌局失败标记累积超过骰子点数的一半，或输光积分且不借贷，会触发转化。"
+        },
+        {
+          "id": "dice-puppets",
+          "label": "骰子受荷官操控",
+          "category": "rule",
+          "summary": "被转化的主播成为荷官的伥鬼，骰子结果可能受操纵。"
+        },
+        {
+          "id": "frozen-points",
+          "label": "冻结积分的脱身策略",
+          "category": "clue",
+          "summary": "祁潜提前冻结部分积分，利用自动解冻避开完全受控的条件。"
+        },
+        {
+          "id": "minus-three-team-pass",
+          "label": "负三层团体通行证",
+          "category": "item",
+          "summary": "可使整支队伍进入负三层；揭穿荷官作弊并提供直播录像证据可获得奖励。"
+        },
+        {
+          "id": "minus-three-shadow",
+          "label": "负三层异常黑影",
+          "category": "threat",
+          "summary": "进入负三层时，温简言短暂看到被黑暗吞没的区域和腐烂脚印，玛琪感知到危险。"
+        }
+      ],
+      "notes": [
+        "本章后段负三层出现的具体危险机制在后续章节继续展开。"
+      ]
+    },
+    {
+      "id": "ch548-welfare-floor",
+      "chapter": 548,
+      "status": "verified",
+      "title": "负三层福利层",
+      "viewpointSequence": [
+        "minus-three-casino",
+        "gacha-floor-investigation"
+      ],
+      "summary": "负三层并非传统赌桌赌场，而是由多台扭蛋机组成的福利层。进入该层需要将地下赌场筹码兑换为特殊游戏币，普通扭蛋机公开奖池概率，奖品包括筹码、道具和特殊效果。温简言等人发现奖池并不会随访客重置，较早进入反而可能错过已经被抽走的奖品。温简言尝试抽取幸运剂却连续落空，队伍开始意识到福利层也隐藏着风险。",
+      "events": [
+        "进入负三层后，筹码需按该层规则兑换为游戏币，兑换后不能退回。",
+        "No.10荷官霍克介绍本层为福利层，场内主要设施为扭蛋机。",
+        "普通扭蛋机展示奖池及概率，奖品包括筹码、道具和天赋冷却相关物品。",
+        "队伍发现奖池在大奖被抽走后才重置，机器中的扭蛋数量会保留先前抽取结果。",
+        "孔卫抽中A级道具，其他队员获得不同结果；温简言尝试抽取幸运剂但连续未中。",
+        "温简言判断不能把福利层视作无风险区域，并发现可通过额外兑换触发新的特殊扭蛋机。"
+      ],
+      "investigation": [
+        {
+          "id": "minus-three-gamecoin",
+          "label": "特殊游戏币",
+          "category": "rule",
+          "summary": "负三层使用独立游戏币，兑换后不可退回。"
+        },
+        {
+          "id": "gacha-pool-persist",
+          "label": "奖池不会自动重置",
+          "category": "rule",
+          "summary": "只有大奖被抽走后奖池才重置，扭蛋数量会反映之前的抽取记录。"
+        },
+        {
+          "id": "gacha-prize-list",
+          "label": "普通扭蛋奖池",
+          "category": "document",
+          "summary": "公开奖池包含空奖、不同额度筹码、道具及特殊效果。"
+        },
+        {
+          "id": "hawk-no10",
+          "label": "No.10霍克",
+          "category": "character",
+          "summary": "负责负三层运作的核心荷官，自称本层为福利层。"
+        },
+        {
+          "id": "special-machine-trigger",
+          "label": "特殊扭蛋机触发条件",
+          "category": "clue",
+          "summary": "温简言通过追加兑换特殊游戏币，触发了此前不存在的红色扭蛋机。"
+        }
+      ],
+      "notes": [
+        "本章奖池数字和概率以原文机器公示为准，后续界面呈现时应避免把普通奖池和特殊奖池混为一谈。"
+      ]
+    },
+    {
+      "id": "ch549-special-gacha",
+      "chapter": 549,
+      "status": "verified",
+      "title": "红色特殊扭蛋机",
+      "viewpointSequence": [
+        "special-gacha-machine",
+        "first-curse-release",
+        "team-escape"
+      ],
+      "summary": "霍克介绍红色特殊扭蛋机的奖品目录，包含高等级道具、特殊通行证和传说级隐藏道具，但抽取也可能释放危险。温简言让孔卫代为抽取，得到嗜吃之牙；常飞羽抽到一张倒计时纸条，倒计时结束后出现只有温简言能看见的黑色怪物，并在他手背留下尸斑。队伍发现怪物仇恨锁定在使用温简言积分抽取的主人身上，于是继续抽取并取得负四层团体通行证，众人赶在怪物追上前逃入电梯。",
+      "events": [
+        "红色特殊扭蛋机公示普通、高级和特殊级奖品目录，包含通行证及传说级隐藏道具。",
+        "孔卫抽出S级道具嗜吃之牙；常飞羽抽出倒计时纸条。",
+        "倒计时结束后黑色怪物出现，只有温简言能看见并感知它，温简言手背出现尸斑。",
+        "队伍推断怪物只会攻击扭蛋主人，其他人无法直接看见或攻击。",
+        "温简言让队员继续抽取，闻雅抽到负四层团体通行证。",
+        "众人撤入电梯，怪物追至门外；进入下一层后温简言手背尸斑逐渐褪去。"
+      ],
+      "investigation": [
+        {
+          "id": "special-gacha-catalog",
+          "label": "特殊扭蛋奖品目录",
+          "category": "document",
+          "summary": "特殊机奖品分为普通、高级和特殊级，可能包含高等级道具、楼层通行证及传说级隐藏道具。"
+        },
+        {
+          "id": "gluttony-tooth",
+          "label": "嗜吃之牙",
+          "category": "item",
+          "summary": "从特殊扭蛋中抽出的S级一次性道具。"
+        },
+        {
+          "id": "countdown-paper",
+          "label": "倒计时纸条",
+          "category": "item",
+          "summary": "纸条上的数字倒数归零后，特殊危险会被释放。"
+        },
+        {
+          "id": "curse-ownership",
+          "label": "扭蛋主人与怪物仇恨",
+          "category": "rule",
+          "summary": "使用某人积分抽出的危险扭蛋，其怪物仇恨会锁定在积分主人身上。"
+        },
+        {
+          "id": "corpse-mark",
+          "label": "青黑色尸斑",
+          "category": "clue",
+          "summary": "怪物出现后，扭蛋主人手背会出现尸斑；进入下一层后可逐渐消退。"
+        },
+        {
+          "id": "minus-four-team-pass",
+          "label": "负四层团体通行证",
+          "category": "item",
+          "summary": "队伍通过特殊扭蛋机获得的集体通行凭证。"
+        }
+      ],
+      "notes": [
+        "怪物的完整分类与应对方法尚需结合后续原文；本章只记录队伍实际观察到的规则。"
+      ]
+    },
+    {
+      "id": "ch550-captains-banquet-entry",
+      "chapter": 550,
+      "status": "verified",
+      "title": "船长晚宴开始",
+      "viewpointSequence": [
+        "dining-hall-arrival",
+        "dress-code-discovery",
+        "banquet-seating"
+      ],
+      "summary": "队伍进入船长晚宴场景，发现晚宴存在严格礼仪要求。部分未穿正装的主播接过酒杯后立即死亡，温简言据此判断着装是入场规则之一，带领队友换上正装再领取酒杯。伊顿伊森宣布晚宴流程包括酒会、用餐和舞会。众人入座后，温简言发现自己的餐盘与其他人不同，里面只有一朵餐巾折成的玫瑰。",
+      "events": [
+        "队伍进入船长晚宴大厅，观察到场内布置与正式晚宴相符。",
+        "有主播因未穿正装而在接过酒杯后死亡。",
+        "温简言根据死者衣着与幸存者衣着差异，推断正装是晚宴规则。",
+        "队伍更换正装后领取酒杯，未再发生异常。",
+        "伊顿伊森宣布晚宴包含用餐和传统舞会。",
+        "众人入座，温简言的餐盘里只有餐巾玫瑰，没有食物。"
+      ],
+      "investigation": [
+        {
+          "id": "captains-banquet-dresscode",
+          "label": "船长晚宴正装要求",
+          "category": "rule",
+          "summary": "参加晚宴需穿符合正式晚宴规范的正装。"
+        },
+        {
+          "id": "banquet-glass",
+          "label": "入场酒杯",
+          "category": "item",
+          "summary": "换上正装后领取酒杯未出现异常，着装与礼仪规则相关。"
+        },
+        {
+          "id": "napkin-rose",
+          "label": "餐盘中的餐巾玫瑰",
+          "category": "clue",
+          "summary": "温简言的餐盘与其他人不同，暂时没有食物，只有折叠玫瑰。"
+        }
+      ],
+      "notes": [
+        "章节结尾进入晚宴用餐环节，具体菜品规则在下一章继续展开。"
+      ]
+    },
+    {
+      "id": "ch551-banquet-meal-and-dance",
+      "chapter": 551,
+      "status": "verified",
+      "title": "晚宴餐桌与尸体舞会",
+      "viewpointSequence": [
+        "banquet-meal",
+        "dance-floor",
+        "dan-zhu-and-wen-jianyan"
+      ],
+      "summary": "晚宴用餐分多道菜进行，温简言的餐盘数次出现玫瑰而非食物。他注意到有人因连续不动餐食而死亡，并通过自己的餐盘变化判断规则并非简单的禁食惩罚。晚宴结束后，死者重新站起并邀请主播跳舞。温简言与尸体共舞，丹朱介入并指出这场晚宴只是游戏，真正的关键是抓住游戏主导者。两人逐渐将行动方向对准伊顿伊森。",
+      "events": [
+        "晚宴按多道菜顺序上菜，温简言的餐盘数次出现餐巾玫瑰。",
+        "部分主播在菜品未动后死亡，队伍观察菜品与死亡之间的关系。",
+        "温简言让队友暂时不吃某一道菜进行验证，自己未因餐盘为空而死亡。",
+        "晚宴结束后，尸体重新起身并邀请主播跳舞。",
+        "舞会中出现活人逐渐变成尸体的现象，舞伴邀请具有强制性。",
+        "丹朱与温简言交谈，指出终止游戏的关键是抓住游戏主导者。",
+        "温简言和丹朱将目标锁定在晚宴主导者伊顿伊森。"
+      ],
+      "investigation": [
+        {
+          "id": "banquet-course-rule",
+          "label": "多道菜的用餐规则",
+          "category": "rule",
+          "summary": "晚宴有连续菜品流程，是否进食与生存有关，但温简言的特殊餐盘说明规则并非简单的连续不吃即死。"
+        },
+        {
+          "id": "dancing-dead",
+          "label": "尸体舞伴",
+          "category": "threat",
+          "summary": "晚宴结束后死者复起并邀请主播共舞，拒绝可能带来危险。"
+        },
+        {
+          "id": "dance-transformation",
+          "label": "舞会中的转化",
+          "category": "clue",
+          "summary": "舞会进行中，部分活人舞伴会在过程中变成尸体。"
+        },
+        {
+          "id": "dan-zhu-intervention",
+          "label": "丹朱介入舞会",
+          "category": "character",
+          "summary": "丹朱能够摆脱舞伴控制，并将温简言带离原本的尸体舞伴。"
+        },
+        {
+          "id": "game-master",
+          "label": "游戏主导者",
+          "category": "clue",
+          "summary": "丹朱指出抓住游戏主导者即可终结这场晚宴游戏，温简言将目标指向伊顿伊森。"
+        }
+      ],
+      "notes": [
+        "本章结尾把行动导向对伊顿伊森的反制，具体后续结果从第552章继续。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 546,
-  "progressNote": "第542章仅核对开场片段；第543—546章已按源文件标题及正文逐章核对。后续章节尚未核实。"
+  "lastVerifiedChapter": 551,
+  "progressNote": "第542章仅核对开场片段；第543—551章已按源文件正文整理。第552章起尚未完成。"
 }
