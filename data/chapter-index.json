@@ -11,512 +11,513 @@
   "totalHeadings": 84,
   "anomalies": [
     "标题编号存在缺号、重复或与正文标号不一致的情况；需要逐段核对，不按编号自动补齐。",
-    "本索引只用于定位章节，不代表每章剧情、视角顺序或调查点已完成核验。"
+    "本索引只用于定位章节，不代表每章剧情、视角顺序或调查点已完成核验。",
+    "源文件本次定位结果共84个标题条目；请以实际标题顺序及正文内容为准，不以预期章数补造缺失标题。"
   ],
   "headings": [
     {
       "sequence": 1,
       "heading": "第五百四十二章",
       "line": 115990,
-      "chapterNumber": null
+      "chapterNumber": 542
     },
     {
       "sequence": 2,
       "heading": "第五百四十三章",
       "line": 116198,
-      "chapterNumber": null
+      "chapterNumber": 543
     },
     {
       "sequence": 3,
       "heading": "第五百四十四章",
       "line": 116444,
-      "chapterNumber": null
+      "chapterNumber": 544
     },
     {
       "sequence": 4,
       "heading": "第五百四十五章",
       "line": 116659,
-      "chapterNumber": null
+      "chapterNumber": 545
     },
     {
       "sequence": 5,
       "heading": "第五百四十六章",
       "line": 116951,
-      "chapterNumber": null
+      "chapterNumber": 546
     },
     {
       "sequence": 6,
       "heading": "第五百四十七章",
       "line": 117223,
-      "chapterNumber": null
+      "chapterNumber": 547
     },
     {
       "sequence": 7,
       "heading": "第五百四十八章",
       "line": 117452,
-      "chapterNumber": null
+      "chapterNumber": 548
     },
     {
       "sequence": 8,
       "heading": "第五百四十九章",
       "line": 117753,
-      "chapterNumber": null
+      "chapterNumber": 549
     },
     {
       "sequence": 9,
       "heading": "第五百五十章",
       "line": 118048,
-      "chapterNumber": null
+      "chapterNumber": 550
     },
     {
       "sequence": 10,
       "heading": "第五百五十一章",
       "line": 118259,
-      "chapterNumber": null
+      "chapterNumber": 551
     },
     {
       "sequence": 11,
       "heading": "第五百五十二章",
       "line": 118485,
-      "chapterNumber": null
+      "chapterNumber": 552
     },
     {
       "sequence": 12,
       "heading": "第五百五十三章",
       "line": 118712,
-      "chapterNumber": null
+      "chapterNumber": 553
     },
     {
       "sequence": 13,
       "heading": "第五百五十四章",
       "line": 118923,
-      "chapterNumber": null
+      "chapterNumber": 554
     },
     {
       "sequence": 14,
       "heading": "第五百五十五章",
       "line": 119159,
-      "chapterNumber": null
+      "chapterNumber": 555
     },
     {
       "sequence": 15,
       "heading": "第五百五十六章",
       "line": 119336,
-      "chapterNumber": null
+      "chapterNumber": 556
     },
     {
       "sequence": 16,
       "heading": "第五百五十七章",
       "line": 119632,
-      "chapterNumber": null
+      "chapterNumber": 557
     },
     {
       "sequence": 17,
       "heading": "第五百五十八章",
       "line": 119806,
-      "chapterNumber": null
+      "chapterNumber": 558
     },
     {
       "sequence": 18,
       "heading": "第五百六十章",
       "line": 120282,
-      "chapterNumber": null
+      "chapterNumber": 560
     },
     {
       "sequence": 19,
       "heading": "第五百六十一章",
       "line": 120492,
-      "chapterNumber": null
+      "chapterNumber": 561
     },
     {
       "sequence": 20,
       "heading": "第五百六十二章",
       "line": 120618,
-      "chapterNumber": null
+      "chapterNumber": 562
     },
     {
       "sequence": 21,
       "heading": "第五百六十三章",
       "line": 120833,
-      "chapterNumber": null
+      "chapterNumber": 563
     },
     {
       "sequence": 22,
       "heading": "第五百六十四章",
       "line": 120945,
-      "chapterNumber": null
+      "chapterNumber": 564
     },
     {
       "sequence": 23,
       "heading": "第五百六十五章",
       "line": 121116,
-      "chapterNumber": null
+      "chapterNumber": 565
     },
     {
       "sequence": 24,
       "heading": "第五百六十六章",
       "line": 121320,
-      "chapterNumber": null
+      "chapterNumber": 566
     },
     {
       "sequence": 25,
       "heading": "第五百六十七章",
       "line": 121604,
-      "chapterNumber": null
+      "chapterNumber": 567
     },
     {
       "sequence": 26,
       "heading": "第五百六十八章",
       "line": 121731,
-      "chapterNumber": null
+      "chapterNumber": 568
     },
     {
       "sequence": 27,
       "heading": "第五百六十九章",
       "line": 121890,
-      "chapterNumber": null
+      "chapterNumber": 569
     },
     {
       "sequence": 28,
       "heading": "第五百七十章",
       "line": 122076,
-      "chapterNumber": null
+      "chapterNumber": 570
     },
     {
       "sequence": 29,
       "heading": "第五百七十一章",
       "line": 122200,
-      "chapterNumber": null
+      "chapterNumber": 571
     },
     {
       "sequence": 30,
       "heading": "第五百七十二章",
       "line": 122317,
-      "chapterNumber": null
+      "chapterNumber": 572
     },
     {
       "sequence": 31,
       "heading": "第五百七十三章",
       "line": 122470,
-      "chapterNumber": null
+      "chapterNumber": 573
     },
     {
       "sequence": 32,
       "heading": "第五百七十四章",
       "line": 122586,
-      "chapterNumber": null
+      "chapterNumber": 574
     },
     {
       "sequence": 33,
       "heading": "第五百七十五章",
       "line": 122880,
-      "chapterNumber": null
+      "chapterNumber": 575
     },
     {
       "sequence": 34,
       "heading": "第五百七十六章",
       "line": 123024,
-      "chapterNumber": null
+      "chapterNumber": 576
     },
     {
       "sequence": 35,
       "heading": "第五百七十八章",
       "line": 123257,
-      "chapterNumber": null
+      "chapterNumber": 578
     },
     {
       "sequence": 36,
       "heading": "第五百七十九章",
       "line": 123376,
-      "chapterNumber": null
+      "chapterNumber": 579
     },
     {
       "sequence": 37,
       "heading": "第五百八十章",
       "line": 123506,
-      "chapterNumber": null
+      "chapterNumber": 580
     },
     {
       "sequence": 38,
       "heading": "第五百八十一章",
       "line": 123658,
-      "chapterNumber": null
+      "chapterNumber": 581
     },
     {
       "sequence": 39,
       "heading": "第五百八十二章",
       "line": 123873,
-      "chapterNumber": null
+      "chapterNumber": 582
     },
     {
       "sequence": 40,
       "heading": "第五百八十三章",
       "line": 124166,
-      "chapterNumber": null
+      "chapterNumber": 583
     },
     {
       "sequence": 41,
       "heading": "第五百八十四章",
       "line": 124321,
-      "chapterNumber": null
+      "chapterNumber": 584
     },
     {
       "sequence": 42,
       "heading": "第五百八十五章",
       "line": 124515,
-      "chapterNumber": null
+      "chapterNumber": 585
     },
     {
       "sequence": 43,
       "heading": "第五百八十六章",
       "line": 124714,
-      "chapterNumber": null
+      "chapterNumber": 586
     },
     {
       "sequence": 44,
       "heading": "第五百八十八章",
       "line": 124984,
-      "chapterNumber": null
+      "chapterNumber": 588
     },
     {
       "sequence": 45,
       "heading": "第五百八十八章",
       "line": 125373,
-      "chapterNumber": null
+      "chapterNumber": 588
     },
     {
       "sequence": 46,
       "heading": "第五百八十九章",
       "line": 125483,
-      "chapterNumber": null
+      "chapterNumber": 589
     },
     {
       "sequence": 47,
       "heading": "第五百九十章",
       "line": 125589,
-      "chapterNumber": null
+      "chapterNumber": 590
     },
     {
       "sequence": 48,
       "heading": "第五百九十一章",
       "line": 125711,
-      "chapterNumber": null
+      "chapterNumber": 591
     },
     {
       "sequence": 49,
       "heading": "第五百九十二章",
       "line": 125862,
-      "chapterNumber": null
+      "chapterNumber": 592
     },
     {
       "sequence": 50,
       "heading": "第五百九十三章",
       "line": 126009,
-      "chapterNumber": null
+      "chapterNumber": 593
     },
     {
       "sequence": 51,
       "heading": "第五百九十四章",
       "line": 126251,
-      "chapterNumber": null
+      "chapterNumber": 594
     },
     {
       "sequence": 52,
       "heading": "第五百九十五章",
       "line": 126428,
-      "chapterNumber": null
+      "chapterNumber": 595
     },
     {
       "sequence": 53,
       "heading": "第五百九十六章",
       "line": 126668,
-      "chapterNumber": null
+      "chapterNumber": 596
     },
     {
       "sequence": 54,
       "heading": "第五百九十七章",
       "line": 126816,
-      "chapterNumber": null
+      "chapterNumber": 597
     },
     {
       "sequence": 55,
       "heading": "第五百九十八章",
       "line": 126988,
-      "chapterNumber": null
+      "chapterNumber": 598
     },
     {
       "sequence": 56,
       "heading": "第五百九十九章",
       "line": 127132,
-      "chapterNumber": null
+      "chapterNumber": 599
     },
     {
       "sequence": 57,
       "heading": "第六百章",
       "line": 127264,
-      "chapterNumber": null
+      "chapterNumber": 600
     },
     {
       "sequence": 58,
       "heading": "第六百零一章",
       "line": 127501,
-      "chapterNumber": null
+      "chapterNumber": 601
     },
     {
       "sequence": 59,
       "heading": "第六百零二章",
       "line": 127656,
-      "chapterNumber": null
+      "chapterNumber": 602
     },
     {
       "sequence": 60,
       "heading": "第六百零三章",
       "line": 127864,
-      "chapterNumber": null
+      "chapterNumber": 603
     },
     {
       "sequence": 61,
       "heading": "第六百零四章",
       "line": 128028,
-      "chapterNumber": null
+      "chapterNumber": 604
     },
     {
       "sequence": 62,
       "heading": "第六百零五章",
       "line": 128189,
-      "chapterNumber": null
+      "chapterNumber": 605
     },
     {
       "sequence": 63,
       "heading": "第六百零六章",
       "line": 128334,
-      "chapterNumber": null
+      "chapterNumber": 606
     },
     {
       "sequence": 64,
       "heading": "第六百零七章",
       "line": 128514,
-      "chapterNumber": null
+      "chapterNumber": 607
     },
     {
       "sequence": 65,
       "heading": "第六百零八章",
       "line": 128651,
-      "chapterNumber": null
+      "chapterNumber": 608
     },
     {
       "sequence": 66,
       "heading": "第六百零九章",
       "line": 128855,
-      "chapterNumber": null
+      "chapterNumber": 609
     },
     {
       "sequence": 67,
       "heading": "第六百一十章",
       "line": 129024,
-      "chapterNumber": null
+      "chapterNumber": 610
     },
     {
       "sequence": 68,
       "heading": "第六百一十一章",
       "line": 129147,
-      "chapterNumber": null
+      "chapterNumber": 611
     },
     {
       "sequence": 69,
       "heading": "第六百一十二章",
       "line": 129352,
-      "chapterNumber": null
+      "chapterNumber": 612
     },
     {
       "sequence": 70,
       "heading": "第六百一十三章",
       "line": 129560,
-      "chapterNumber": null
+      "chapterNumber": 613
     },
     {
       "sequence": 71,
       "heading": "第六百一十四章",
       "line": 129937,
-      "chapterNumber": null
+      "chapterNumber": 614
     },
     {
       "sequence": 72,
       "heading": "第六百一十五章",
       "line": 130084,
-      "chapterNumber": null
+      "chapterNumber": 615
     },
     {
       "sequence": 73,
       "heading": "第六百一十六章",
       "line": 130309,
-      "chapterNumber": null
+      "chapterNumber": 616
     },
     {
       "sequence": 74,
       "heading": "第六百一十七章",
       "line": 130522,
-      "chapterNumber": null
+      "chapterNumber": 617
     },
     {
       "sequence": 75,
       "heading": "第六百一十八章",
       "line": 130753,
-      "chapterNumber": null
+      "chapterNumber": 618
     },
     {
       "sequence": 76,
       "heading": "第六百一十九章",
       "line": 130926,
-      "chapterNumber": null
+      "chapterNumber": 619
     },
     {
       "sequence": 77,
       "heading": "第六百二十章",
       "line": 131151,
-      "chapterNumber": null
+      "chapterNumber": 620
     },
     {
       "sequence": 78,
       "heading": "第六百二十一章",
       "line": 131366,
-      "chapterNumber": null
+      "chapterNumber": 621
     },
     {
       "sequence": 79,
       "heading": "第六百二十二章",
       "line": 131776,
-      "chapterNumber": null
+      "chapterNumber": 622
     },
     {
       "sequence": 80,
       "heading": "第六百二十三章",
       "line": 131987,
-      "chapterNumber": null
+      "chapterNumber": 623
     },
     {
       "sequence": 81,
       "heading": "第六百二十四章",
       "line": 132163,
-      "chapterNumber": null
+      "chapterNumber": 624
     },
     {
       "sequence": 82,
       "heading": "第六百二十五章",
       "line": 132331,
-      "chapterNumber": null
+      "chapterNumber": 625
     },
     {
       "sequence": 83,
       "heading": "第六百二十六章",
       "line": 132619,
-      "chapterNumber": null
+      "chapterNumber": 626
     },
     {
       "sequence": 84,
       "heading": "第六百二十七章",
       "line": 132775,
-      "chapterNumber": null
+      "chapterNumber": 627
     }
   ]
 }
