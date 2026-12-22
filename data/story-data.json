@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-551-partial-542",
+  "contentStatus": "verified-through-chapter-556-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -535,8 +535,264 @@
       "notes": [
         "本章结尾把行动导向对伊顿伊森的反制，具体后续结果从第552章继续。"
       ]
+    },
+    {
+      "id": "ch552-banquet-boss-defeated",
+      "chapter": 552,
+      "status": "verified",
+      "title": "晚宴主导者与继任者",
+      "viewpointSequence": [
+        "dance-floor-team-support",
+        "dan-zhu-confronts-eaton",
+        "alex-takes-over"
+      ],
+      "summary": "丹朱把舞池中的尸体压力留给温简言及其盟友，自己接近伊顿伊森并将其击杀。尸体舞会随之停止，但伊顿伊森体内又出现短暂的黑色人形异象。随后亚历克斯接任管理工作，宣布晚宴三天后重开，并调整住宿费用和房间选择规则。温简言与黄毛选择前往更深的负九层。",
+      "events": [
+        "温简言与丹朱在舞池中接近伊顿伊森，其他队伍加入协助应对尸体。",
+        "丹朱击杀伊顿伊森，舞池中的尸体失去控制并倒地。",
+        "伊顿伊森尸体内部出现黑色人形异象，随后消失。",
+        "亚历克斯现身接替伊顿伊森，宣布晚宴将在三天后重新举办。",
+        "住宿费用上调，负九层开放；温简言和黄毛抽取并进入负九层，其余队员留在负八层。"
+      ],
+      "investigation": [
+        {
+          "id": "eaton-eason-defeat",
+          "label": "伊顿伊森被击杀",
+          "category": "event",
+          "summary": "丹朱在舞会中击杀船上管理者伊顿伊森，尸体舞会随即停止。"
+        },
+        {
+          "id": "black-form-from-eaton",
+          "label": "尸体内的黑色人形",
+          "category": "clue",
+          "summary": "伊顿伊森尸体内部爬出与其形态相似的黑影，随后融入光线消失。"
+        },
+        {
+          "id": "alex-successor",
+          "label": "亚历克斯接任管理",
+          "category": "character",
+          "summary": "伊顿伊森无法继续工作后，亚历克斯接手晚宴及住宿管理。"
+        },
+        {
+          "id": "night-two-room-prices",
+          "label": "第二晚住宿费用",
+          "category": "rule",
+          "summary": "负八层与负九层住宿价格上调，保留原房间也需额外支付费用。"
+        }
+      ],
+      "notes": [
+        "丹朱的战斗细节与黑色人形的性质不做超出正文的解释。"
+      ]
+    },
+    {
+      "id": "ch553-night-corridor-attack",
+      "chapter": 553,
+      "status": "verified",
+      "title": "玫瑰留言与负八层袭击",
+      "viewpointSequence": [
+        "wen-jianyan-cabin",
+        "team-chat-reports",
+        "next-morning-minus-four"
+      ],
+      "summary": "温简言收到一朵玫瑰，确认巫烛通过简短留言表达无法进入副本、想念他的意思。与此同时，负八层走廊出现水滴声、脚步声和敲门声，尸体逐间侵入，但温简言队伍因晚宴中避开特定海产品而没有被真正锁定。温简言推断用餐时的三道海产品与夜间尸体注视之间存在对应关系。次日队伍在负四层会合，确认负八层已经发生大量伤亡。",
+      "events": [
+        "温简言收到玫瑰并发现其中夹着巫烛留下的简短纸条。",
+        "负八层出现水滴声、脚步声和连续敲门声，部分舱门被异常力量打开。",
+        "尸体进入房间后似乎未能锁定温简言队伍成员，危险离开。",
+        "队伍通过群聊交换遭遇，温简言将袭击与晚宴中特定海产品联系起来。",
+        "次日众人在负四层会合，确认负八层已不再安全，伤亡严重。"
+      ],
+      "investigation": [
+        {
+          "id": "rose-message",
+          "label": "玫瑰中的留言",
+          "category": "clue",
+          "summary": "纸条表达留言者无法进入副本并想念温简言，结合前后情境可确认与巫烛有关。"
+        },
+        {
+          "id": "minus-eight-knocking",
+          "label": "负八层敲门与入侵",
+          "category": "threat",
+          "summary": "夜间尸体沿走廊逐间敲门，部分舱门会被异常力量打开。"
+        },
+        {
+          "id": "seafood-meal-trigger",
+          "label": "海产品与袭击条件",
+          "category": "rule",
+          "summary": "温简言发现晚宴中被玫瑰替代的几道海产品可能对应夜间尸体锁定条件。"
+        },
+        {
+          "id": "minus-eight-collapse",
+          "label": "负八层失守",
+          "category": "event",
+          "summary": "一夜之后负八层出现大量伤亡和环境破坏，已不再适合作为安全住宿区。"
+        }
+      ],
+      "notes": [
+        "袭击条件的完整推理以正文中队伍讨论为准，不把猜测写成系统公告。"
+      ]
+    },
+    {
+      "id": "ch554-minus-four-waiting-room",
+      "chapter": 554,
+      "status": "verified",
+      "title": "负四层的等待大厅",
+      "viewpointSequence": [
+        "minus-four-entry",
+        "two-hour-wait",
+        "team-finances",
+        "coin-anomaly",
+        "alliance-formed"
+      ],
+      "summary": "温简言一行进入负四层，发现这里不是赌桌，而是一个需要等待两小时才会开放后续流程的红色大厅。等待期间陈默统计队伍资产，温简言展示自己仍有巨额积分。玛琪发现温简言剩余的特殊扭蛋币正在持续释放黑色灵异物质，硬币无法丢弃，只能使用。为避免同时承受硬币异变与负四层未知机制，温简言决定分头行动，并在负一层召集祁潜和陈澄合作。",
+      "events": [
+        "负四层入口与前三层不同，内部为红色大厅、座椅和关闭的屏幕。",
+        "柜台工作人员只告知两小时后再来，队伍等待期间统计资金。",
+        "温简言展示剩余特殊扭蛋币，玛琪发现硬币正持续释放危险物质。",
+        "温简言试图丢弃硬币但硬币自动回到身边，推断必须将其使用掉。",
+        "温简言决定队伍留在负四层，自己处理扭蛋币，并在负一层联络祁潜与陈澄，促成临时合作。"
+      ],
+      "investigation": [
+        {
+          "id": "minus-four-two-hours",
+          "label": "两小时开放提示",
+          "category": "rule",
+          "summary": "负四层柜台工作人员只给出两小时后这一提示，具体开放内容当时未知。"
+        },
+        {
+          "id": "team-assets",
+          "label": "队伍资产统计",
+          "category": "record",
+          "summary": "队伍统计各自积分，温简言的资金储备显著高于其他成员。"
+        },
+        {
+          "id": "special-coin-corruption",
+          "label": "特殊扭蛋币异变",
+          "category": "threat",
+          "summary": "离开负三层后未使用的特殊扭蛋币持续释放黑色灵异物质，且无法被丢弃。"
+        },
+        {
+          "id": "coin-must-be-used",
+          "label": "硬币无法丢弃",
+          "category": "rule",
+          "summary": "特殊扭蛋币会自动回到持有者身边，必须通过使用来处理。"
+        },
+        {
+          "id": "temporary-alliance",
+          "label": "祁潜与陈澄临时合作",
+          "category": "event",
+          "summary": "温简言以通行证、拍卖会邀请函和保镖需求为条件，促成三人合作。"
+        }
+      ],
+      "notes": [
+        "本章未揭示负四层两小时后具体项目，需从后续章节继续。"
+      ]
+    },
+    {
+      "id": "ch555-debt-collector-and-return",
+      "chapter": 555,
+      "status": "verified",
+      "title": "收债人与负三层回返",
+      "viewpointSequence": [
+        "minus-one-gambling-floor",
+        "debt-collector-appearance",
+        "minus-three-return"
+      ],
+      "summary": "祁潜与陈澄在负一层找到沉浸于赌局、受到赌场氛围影响的温简言，并将他强行拉离赌桌。温简言解释自己借助这种狂热赚取筹码。随后收债人出现，将无法偿还债务的主播拖走。三人用赢得的筹码兑换负三层通行证，再次返回扭蛋层；温简言提醒祁潜和陈澄，自己此前留下的两只扭蛋鬼仍可能存在。",
+      "events": [
+        "祁潜和陈澄在负一层找到正在赌桌上下注的温简言。",
+        "两人将温简言从赌桌旁拖离，使其摆脱赌场狂热影响。",
+        "温简言解释负一层的群体性赌博狂热会影响主播心智，并展示自己赢得的大量筹码。",
+        "收债人出现，用铁链带走无法偿还债务的主播。",
+        "三人用赢得的筹码兑换负三层通行证并返回。",
+        "温简言透露此前留下的两只扭蛋鬼仍在负三层，祁潜与陈澄被迫面对后续危险。"
+      ],
+      "investigation": [
+        {
+          "id": "gambling-frenzy",
+          "label": "负一层群体狂热",
+          "category": "threat",
+          "summary": "赌场环境会放大赌博欲望，令参与者难以保持清醒。"
+        },
+        {
+          "id": "debt-collector",
+          "label": "收债人",
+          "category": "character",
+          "summary": "当主播债务累积到无法偿还的程度，收债人会出现并强行带走欠债者。"
+        },
+        {
+          "id": "debt-collection-chain",
+          "label": "收债铁链",
+          "category": "threat",
+          "summary": "收债人使用铁链束缚欠债者，将其拖入电梯带走。"
+        },
+        {
+          "id": "gacha-ghosts-remain",
+          "label": "遗留的两只扭蛋鬼",
+          "category": "threat",
+          "summary": "温简言此前离开负三层时没有消灭两只鬼，它们仍可能留在原地。"
+        }
+      ],
+      "notes": [
+        "收债人带走欠债者后的去向在本章未说明。"
+      ]
+    },
+    {
+      "id": "ch556-substitution-artifact",
+      "chapter": 556,
+      "status": "verified",
+      "title": "替命翡翠与扭蛋机再挑战",
+      "viewpointSequence": [
+        "minus-three-elevator",
+        "artifact-substitution",
+        "special-gacha-retry"
+      ],
+      "summary": "温简言说明负三层残留的两只扭蛋鬼只有硬币主人能看见和攻击。祁潜提供替死娃娃，但它只能迷惑普通级鬼；陈澄随后使用一件由两半翡翠构成的道具，以自身替代温简言承受危险。三人利用有限时间再次操作特殊扭蛋机，祁潜抽到道具和高级鬼，温简言继续抽取却未得到陈澄想要的拍卖会邀请函，最终带着特殊级奖品撤离。",
+      "events": [
+        "祁潜与陈澄得知两只扭蛋鬼的存在，确认只有硬币主人能看见并攻击它们。",
+        "祁潜交出替死娃娃，普通级鬼受到影响，高级鬼仍不受影响。",
+        "陈澄使用成对翡翠道具，让自己暂时替代温简言承受命运与攻击。",
+        "温简言与祁潜重新抽取特殊扭蛋，祁潜获得道具及高级鬼倒计时。",
+        "温简言为取得拍卖会邀请函继续抽取，最终得到特殊级奖品但未获得邀请函。",
+        "陈澄击退多只追逐的黑影，三人撤离负三层。"
+      ],
+      "investigation": [
+        {
+          "id": "substitute-doll-limit",
+          "label": "替死娃娃的等级限制",
+          "category": "rule",
+          "summary": "替死娃娃能够影响普通级鬼，但无法完全迷惑等级更高的鬼。"
+        },
+        {
+          "id": "paired-jade-artifact",
+          "label": "成对翡翠替命道具",
+          "category": "item",
+          "summary": "两半翡翠分别由两人持有并滴血激活，可使一方暂时代替另一方承受命运与危险。"
+        },
+        {
+          "id": "ghost-owner-visibility",
+          "label": "扭蛋鬼与硬币主人",
+          "category": "rule",
+          "summary": "扭蛋鬼主要针对硬币主人，只有主人能直接看见并攻击它们。"
+        },
+        {
+          "id": "special-gacha-pity",
+          "label": "特殊扭蛋保底",
+          "category": "rule",
+          "summary": "特殊扭蛋抽取存在保底机制，但保底奖励未必是目标邀请函。"
+        },
+        {
+          "id": "auction-invitation-missed",
+          "label": "拍卖会邀请函未取得",
+          "category": "event",
+          "summary": "温简言多次抽取后仍未获得陈澄所需的拍卖会邀请函。"
+        }
+      ],
+      "notes": [
+        "陈澄替命道具的具体持续时间与副作用以原文描述为准；本章记载其行动时限为十五分钟。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 551,
-  "progressNote": "第542章仅核对开场片段；第543—551章已按源文件正文整理。第552章起尚未完成。"
+  "lastVerifiedChapter": 556,
+  "progressNote": "第542章仅核对开场片段；第543—556章已逐章整理。第557章起尚未核实。"
 }
