@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-556-partial-542",
+  "contentStatus": "verified-through-chapter-561-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -791,8 +791,282 @@
       "notes": [
         "陈澄替命道具的具体持续时间与副作用以原文描述为准；本章记载其行动时限为十五分钟。"
       ]
+    },
+    {
+      "id": "ch557-human-horse-race",
+      "chapter": 557,
+      "status": "verified",
+      "title": "负四层的人马赛",
+      "viewpointSequence": [
+        "race-audience",
+        "race-outcome",
+        "wen-jianyan-reflection"
+      ],
+      "summary": "负四层的等待结束后，队伍进入赛马场，发现所谓赛马其实是因债务而被异化成马形的人类。观众可付费给赛马制造障碍或施加伤害，下注者在追逐赔率的过程中逐渐成为施虐者。温简言拒绝下注，观察到这场比赛把债务、赌博和人性恶意连接成循环，并意识到副本的终点条件并不明确。",
+      "events": [
+        "赛马场屏幕逐一介绍十名被异化成马形的欠债者。",
+        "观众可下注，并通过付费选项给赛马添加障碍、伤害或增益。",
+        "赛程中观众不断干预比赛，赛马遭受严重伤害，观众席逐渐陷入集体狂热。",
+        "五号赛马抵达终点后死亡，比赛结束并宣布下一场将在六小时后举行。",
+        "队伍梳理副本循环：住宿需要资金、赚钱需要赌博、债务无法偿还者会沦为赛马。",
+        "温简言返回负九层，因赛马场的残酷场面产生强烈生理不适，并开始思考航线终点与副本时限之间的漏洞。"
+      ],
+      "investigation": [
+        {
+          "id": "debt-horses",
+          "label": "欠债者异化成赛马",
+          "category": "threat",
+          "summary": "无法偿还债务的主播被异化成马形，成为赛马项目中的参赛者。"
+        },
+        {
+          "id": "race-audience-controls",
+          "label": "观众干预权限",
+          "category": "rule",
+          "summary": "观众可付费为指定赛马添加普通障碍、灵异障碍或身体状态变化。"
+        },
+        {
+          "id": "race-betting",
+          "label": "赛马下注规则",
+          "category": "rule",
+          "summary": "观众下注后可获得赔付，获胜赛马的债务会被清零。"
+        },
+        {
+          "id": "race-cycle",
+          "label": "赌博与债务循环",
+          "category": "clue",
+          "summary": "住宿持续涨价迫使主播赌博，债务失控后又被转化为赛马，形成循环。"
+        },
+        {
+          "id": "voyage-end-condition",
+          "label": "航线终点未明确",
+          "category": "clue",
+          "summary": "副本结束条件与完成航线有关，但航行时长与具体日期没有给出。"
+        }
+      ],
+      "notes": [
+        "不把温简言对副本漏洞的初步思考写成已验证的通关方法。"
+      ]
+    },
+    {
+      "id": "ch558-elevator-tip-and-auction-prep",
+      "chapter": 558,
+      "status": "verified",
+      "title": "电梯小费与负七层油画",
+      "viewpointSequence": [
+        "minus-nine-room",
+        "elevator-tip-trap",
+        "minus-seven-corridor",
+        "auction-preparation"
+      ],
+      "summary": "温简言发现负九层房间的天花板裂缝继续扩大，随后乘电梯前往负七层。电梯侍者开始索要高额小费，其他主播因拒付而在出电梯时坠入黑洞。温简言付出小费避开陷阱，并在负七层走廊观察到与负三层黑影相似的模糊肖像油画。费加洛说明拍卖会流程、邀请制与拍卖品规则，绅士和苏成也出现在走廊。",
+      "events": [
+        "负九层房间天花板继续渗水，温简言判断该层也将逐步失守。",
+        "电梯侍者索要十万积分小费，拒付者出电梯后脚下地面化为黑洞并坠落。",
+        "温简言支付小费，安全抵达负七层。",
+        "温简言观察走廊油画，发现画中模糊人像与负三层黑影有相似特征。",
+        "费加洛解释拍卖会邀请、拍品评级、竞价和交付流程。",
+        "绅士与苏成出现，温简言与费加洛、祁潜一同进入贵宾包厢准备拍卖。"
+      ],
+      "investigation": [
+        {
+          "id": "elevator-tip",
+          "label": "电梯强制小费",
+          "category": "rule",
+          "summary": "电梯侍者索要高额小费，拒绝支付后离开电梯可能触发坠落陷阱。"
+        },
+        {
+          "id": "minus-seven-portraits",
+          "label": "负七层模糊肖像画",
+          "category": "clue",
+          "summary": "油画中的人物面容被阴影遮蔽，只能看清惨白的手掌，与负三层黑影存在相似之处。"
+        },
+        {
+          "id": "auction-invitation-rules",
+          "label": "拍卖会邀请制度",
+          "category": "rule",
+          "summary": "拍卖会采取会员邀请制，消费金额影响邀请名额，副本化后出现新的邀请渠道。"
+        },
+        {
+          "id": "auctioneer-karl",
+          "label": "拍卖师卡尔贝尔",
+          "category": "character",
+          "summary": "负责拍卖品鉴定与拍卖流程，是可能了解负七层油画秘密的管理者。"
+        }
+      ],
+      "notes": [
+        "拒付小费者坠落的后续去向在本章未交代。"
+      ]
+    },
+    {
+      "id": "ch559-dead-sea-scroll-auction",
+      "chapter": 559,
+      "status": "verified",
+      "title": "死海古卷竞拍",
+      "viewpointSequence": [
+        "auction-bidding",
+        "su-cheng-confrontation",
+        "dan-zhu-deal",
+        "team-reunion"
+      ],
+      "summary": "拍卖会压轴突然出现未提前公示的SSS级道具死海古卷。温简言与苏成代表的神谕展开竞价，价格一路攀升，最终神谕以二十亿积分拍得古卷。温简言在拍卖后与苏成私下谈话，劝他停止与梦魇合作但未能改变其决定。丹朱答应另送一张拍卖会邀请函，作为温简言帮助朋友的交换。随后住宿费用再次上涨，温简言让队友入住负十层，自己却选择继续住在负九层丁13房，等待拍卖品送达并准备再次前往甲板。",
+      "events": [
+        "拍卖会压轴出现此前未公示的SSS级道具死海古卷，起拍价一亿积分。",
+        "温简言与苏成代表的神谕竞价，丹朱中途加入抬价，最终神谕以二十亿积分成交。",
+        "温简言与苏成单独交谈，指出梦魇可能扭曲其判断并劝其停手，苏成最终离开。",
+        "丹朱答应为温简言的朋友提供一张拍卖会邀请函，交换条件暂时记账。",
+        "亚历克斯宣布负八层关闭，负九层与负十层住宿价格上调。",
+        "温简言安排队友入住负十层，自己支付费用保留负九层丁13房。",
+        "拍卖会侍者将温简言竞拍所得送至房间，温简言等待天花板裂缝进一步扩大。"
+      ],
+      "investigation": [
+        {
+          "id": "dead-sea-scroll",
+          "label": "SSS级死海古卷",
+          "category": "item",
+          "summary": "拍卖会压轴出现的关键道具，神谕以二十亿积分取得所有权。"
+        },
+        {
+          "id": "auction-undisclosed-item",
+          "label": "未公示压轴拍品",
+          "category": "clue",
+          "summary": "死海古卷没有提前出现在拍卖公示中，拍卖安排存在刻意隐瞒。"
+        },
+        {
+          "id": "su-cheng-allegiance",
+          "label": "苏成与神谕",
+          "category": "character",
+          "summary": "苏成继续为神谕行动，温简言试图劝阻但未能改变其选择。"
+        },
+        {
+          "id": "dan-zhu-invitation",
+          "label": "丹朱承诺的邀请函",
+          "category": "clue",
+          "summary": "丹朱答应提供一张额外拍卖会邀请函，具体交换条件尚未兑现。"
+        },
+        {
+          "id": "minus-ten-opening",
+          "label": "负十层开放",
+          "category": "rule",
+          "summary": "负八层关闭后，住宿价格继续上涨，负十层开放。"
+        },
+        {
+          "id": "ding-thirteen-room",
+          "label": "丁13房的选择",
+          "category": "clue",
+          "summary": "温简言刻意保留负九层最易被入侵的丁13房，以便寻找通往甲板的路径。"
+        }
+      ],
+      "notes": [
+        "苏成竞价行为的真实动机尚未完全揭示；不要把温简言的推测写成确定事实。"
+      ]
+    },
+    {
+      "id": "ch560-deck-route-and-wheel",
+      "chapter": 560,
+      "status": "verified",
+      "title": "重返甲板与逆向航线",
+      "viewpointSequence": [
+        "minus-nine-room-breach",
+        "minus-eight-and-deck",
+        "bridge-and-navigation-chart",
+        "debt-collector-attack"
+      ],
+      "summary": "温简言等待丁13房天花板裂缝扩大后，主动凿穿天花板，借助拍卖所得的隐匿斗篷穿过已沦陷的负八层，抵达暴雨中的甲板。他发现浮尸与船体共同移动，随后潜入驾驶舱，看到无人操控的老旧船舵正在转动，航线图显示船只沿既定航线反向行驶。收债人追入驾驶舱，温简言以受伤为代价扭动船舵，使船体倾斜并逃出。",
+      "events": [
+        "温简言等待负九层丁13房裂缝扩大，凿穿天花板进入负八层。",
+        "他使用SS级隐匿斗篷避开已沦陷区域中的浮尸，抵达甲板。",
+        "温简言关闭直播，独自穿过甲板与船舱前往驾驶舱。",
+        "驾驶舱内老旧船舵无人操控却自行转动，航线图显示船只位置逆向移动。",
+        "温简言通过舷窗确认浮尸与船只共同移动，推断幸运号正在返回始发地。",
+        "收债人进入驾驶舱攻击，温简言手臂受伤后扭动船舵，使船体倾斜并趁机逃离。"
+      ],
+      "investigation": [
+        {
+          "id": "ss-veil",
+          "label": "SS级隐匿斗篷",
+          "category": "item",
+          "summary": "拍卖所得道具，可在短时间内遮蔽使用者的气息与身形。"
+        },
+        {
+          "id": "upper-lower-deck-boundary",
+          "label": "上下层空间分界",
+          "category": "clue",
+          "summary": "负一至负七层与负八至负十八层似乎属于不同空间区域。"
+        },
+        {
+          "id": "unmanned-wheel",
+          "label": "自行转动的老式船舵",
+          "category": "clue",
+          "summary": "驾驶舱内没有操作者，老旧船舵却自行改变方向。"
+        },
+        {
+          "id": "reverse-route",
+          "label": "逆向航线",
+          "category": "major-clue",
+          "summary": "航线图与海面浮尸的移动表明幸运号并非驶向目的地，而是在返回始发地。"
+        },
+        {
+          "id": "collector-guards-bridge",
+          "label": "收债人守卫驾驶舱",
+          "category": "threat",
+          "summary": "收债人会阻止接近驾驶舱的人，且能以铁链发动强力攻击。"
+        }
+      ],
+      "notes": [
+        "温简言扭动船舵后造成船体倾斜的具体机制尚未解释，不擅自补充。"
+      ]
+    },
+    {
+      "id": "ch561-wuzhu-alliance-and-return",
+      "chapter": 561,
+      "status": "verified",
+      "title": "巫烛进入副本与临时同盟",
+      "viewpointSequence": [
+        "deck-blackout",
+        "wuzhu-appearance",
+        "return-to-cabin",
+        "team-debrief"
+      ],
+      "summary": "温简言在甲板上受到浮尸围攻时，巫烛现身并将他带入黑暗隔离空间，替他挡住攻击。温简言提出结盟，巫烛说明幸运游轮是梦魇掌控严密的新副本，自己的力量受到限制，但现在已能进入船内。两人返回温简言的舱房，巫烛帮助他恢复受伤手臂。温简言向队友说明航线正在逆向行驶，并提出游轮可能并非梦魇创造的产物。",
+      "events": [
+        "温简言在甲板上暴露后被浮尸锁定，手背印记触发，巫烛现身保护他。",
+        "巫烛将温简言带入黑暗空间，暂时隔绝外界攻击与窥视。",
+        "温简言提出需要同盟，巫烛同意并说明自己受副本规则限制。",
+        "巫烛带温简言返回船舱，温简言主动提供血液帮助巫烛恢复状态。",
+        "巫烛说明自己无法稳定干扰直播间或完全隐藏身形，双方约定其暂时留在戒指中。",
+        "次日温简言向队友复盘甲板探索结果，说明航线逆行，并提出幸运号可能不是梦魇原生造物。"
+      ],
+      "investigation": [
+        {
+          "id": "wuzhu-entry",
+          "label": "巫烛进入幸运游轮",
+          "category": "event",
+          "summary": "巫烛通过温简言在甲板上打开的突破口进入副本，但力量受到严格限制。"
+        },
+        {
+          "id": "wuzhu-limits",
+          "label": "巫烛的副本限制",
+          "category": "rule",
+          "summary": "幸运游轮是新生成且由梦魇严密控制的副本，巫烛无法像在其他副本中那样自由干预。"
+        },
+        {
+          "id": "blood-stabilization",
+          "label": "血液帮助巫烛稳定",
+          "category": "clue",
+          "summary": "温简言的血液能帮助巫烛恢复实体稳定性。"
+        },
+        {
+          "id": "ship-not-nightmare-origin",
+          "label": "游轮可能并非梦魇造物",
+          "category": "major-clue",
+          "summary": "逆向航线、老式船舵和副本中的异象使温简言怀疑幸运号并非梦魇原生创造。"
+        }
+      ],
+      "notes": [
+        "关于幸运号的真实来源仍是推断，尚未在本章证实。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 556,
-  "progressNote": "第542章仅核对开场片段；第543—556章已逐章整理。第557章起尚未核实。"
+  "lastVerifiedChapter": 561,
+  "progressNote": "第542章仅核对开场片段；第543—561章已按源文件正文逐章整理。原文件中章节559标题位于第558章正文末段，章节索引已记录实际行号。第562章起尚未核实。"
 }
