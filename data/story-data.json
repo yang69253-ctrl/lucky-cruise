@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-571-partial-542",
+  "contentStatus": "verified-through-chapter-576-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -1545,8 +1545,275 @@
       "notes": [
         "本条仅覆盖已读取的第571章主要段落；赛马比赛后续结果与队伍进入荷官区域后的事件待续读核实。"
       ]
+    },
+    {
+      "id": "ch572-no9-backroom-breach",
+      "chapter": 572,
+      "status": "verified",
+      "title": "突袭赛马场后台",
+      "viewpointSequence": [
+        "race-track-and-backstage",
+        "no9-office-attack",
+        "captain-banquet"
+      ],
+      "summary": "温简言归队后，闻雅等人利用红色筹码引诱赛马场柜台工作人员靠近，由闻雅隔窗制服对方并取得钥匙。众人进入后台，循着售票铃线找到隐藏通道，孔卫以天赋撞开墙壁。赛马场中的季观仍在比赛，绅士暗中针对他，导致其失去眼睛和手指。温简言一行深入屠宰场般的后台区域，遭No.9荷官艾斯利发现并遭收债人围攻。另一边，黄毛按苏成提供的办法激怒绅士，使其在赛马场内违规对客人动手，触发强制驱逐。",
+      "events": [
+        "陈澄加入行动，队伍决定趁赛马场开赛时寻找No.9荷官。",
+        "闻雅用红色筹码引诱柜台工作人员靠近，利用手臂灵活性将其制服并取出钥匙。",
+        "队伍进入柜台后方，通过铃铛和暗线定位隐藏通道，孔卫用天赋撞开入口。",
+        "后台屠宰场中挂满被异化赛马的尸体，No.9通过监控发现入侵者并召来收债人。",
+        "陈澄与闻雅留下拖住收债人，其他人继续寻找荷官。",
+        "赛马场内季观遭到绅士针对，失去双眼和手指；黄毛与玛琪继续通过视力和灵媒配合为他传递赛道信息。",
+        "黄毛按照苏成提示进入绅士包厢，诱使绅士在赛马场禁斗规则下对自己动手，触发侍者驱逐程序。"
+      ],
+      "investigation": [
+        {
+          "id": "no9-counter-key",
+          "label": "赛马场后台钥匙",
+          "category": "item",
+          "summary": "柜台工作人员被制服后，闻雅从其身上取得通往后台的钥匙。"
+        },
+        {
+          "id": "bell-hidden-route",
+          "label": "售票铃与隐藏通道",
+          "category": "clue",
+          "summary": "售票铃背后的暗线指向一处隐藏入口，孔卫的天赋可强行破开。"
+        },
+        {
+          "id": "horse-slaughterhouse",
+          "label": "赛马屠宰场",
+          "category": "location",
+          "summary": "后台区域悬挂着大量被异化赛马的尸体，证明赛马项目以欠债主播为原料。"
+        },
+        {
+          "id": "race-arena-no-fight",
+          "label": "赛马场内禁止斗殴",
+          "category": "rule",
+          "summary": "赛马场保留了部分旧有规则，客人之间发生暴力行为会触发侍者驱逐。"
+        },
+        {
+          "id": "gentleman-targets-ji-guan",
+          "label": "绅士针对季观",
+          "category": "threat",
+          "summary": "绅士付费对季观施加伤害，目的并非单纯赢得赌局，而是报复温简言。"
+        }
+      ],
+      "notes": [
+        "本章赛马场内季观遭受的具体伤害与后台行动并行发生，后续结果见第575章。"
+      ]
+    },
+    {
+      "id": "ch573-blood-chip-factory",
+      "chapter": 573,
+      "status": "verified",
+      "title": "血色筹码工厂与No.9现身",
+      "viewpointSequence": [
+        "backstage-slaughterhouse",
+        "chip-production-room",
+        "no9-confrontation"
+      ],
+      "summary": "队伍在屠宰场后台遭收债人围堵，陈澄与闻雅留下阻拦，其他人沿血槽深入。众人发现巨大管道房间正在用欠债主播受折磨后流出的血液制造血色筹码。温简言找到成品筹码储藏箱，指挥孔卫破箱搜走大量筹码，以此迫使负责赛马场的No.9艾斯利现身。艾斯利操纵地面血液发动攻击，队伍陷入苦战，陈澄最终从侧面斩杀荷官。",
+      "events": [
+        "队伍进入后台后遭多个收债人围攻，陈澄与闻雅留下牵制，其他人继续深入。",
+        "众人沿着血槽抵达巨大的管道房间，发现血色筹码的制造过程。",
+        "温简言推断筹码工厂必然存有成品，指挥队伍拆开铁箱收集血色筹码。",
+        "筹码大量失窃迫使No.9艾斯利现身，她操纵地面血液攻击入侵者。",
+        "队伍在艾斯利的血液攻击下逐渐落入下风，陈澄趁机从侧面斩断艾斯利。"
+      ],
+      "investigation": [
+        {
+          "id": "blood-chip-production",
+          "label": "血色筹码制造",
+          "category": "major-clue",
+          "summary": "筹码工厂以欠债主播受折磨后流出的血液为原料，制造价值百万积分的血色筹码。"
+        },
+        {
+          "id": "chip-storage-boxes",
+          "label": "成品筹码铁箱",
+          "category": "item",
+          "summary": "工厂内存在储存成品血色筹码的铁箱，温简言借此引出管理荷官。"
+        },
+        {
+          "id": "no9-aisley-real",
+          "label": "No.9艾斯利现身",
+          "category": "character",
+          "summary": "赛马场管理荷官艾斯利在筹码大量失窃后现身，能够操纵地面血液攻击。"
+        },
+        {
+          "id": "blood-manipulation",
+          "label": "血液操控",
+          "category": "threat",
+          "summary": "艾斯利可令地面血液活化并攻击目标，受伤者流出的血也可能反过来成为攻击媒介。"
+        }
+      ],
+      "notes": [
+        "艾斯利被斩杀的完整结果及遗留物在第575章继续确认。"
+      ]
+    },
+    {
+      "id": "ch574-seasoned-rescue-and-chip-shard",
+      "chapter": 574,
+      "status": "verified",
+      "title": "赛马救援与No.9的弱点",
+      "viewpointSequence": [
+        "seasoned-horse-race",
+        "backstage-blood-factory",
+        "no9-final-battle"
+      ],
+      "summary": "黄毛与玛琪为救季观寻求苏成帮助，苏成无法亲自出手，却给出针对绅士的破局建议。与此同时，温简言一行在筹码工厂与No.9交战，陈澄和闻雅先后协助控制收债人，队伍最终击败艾斯利。温简言利用荷官必须履行赛马场管理职责的规则，迫使她宣布冠军。",
+      "events": [
+        "黄毛在赛马场外观察季观的伤势，并向苏成求助。",
+        "苏成说明自己不能直接干预，但提供了让绅士违反赛马场禁斗规则的办法。",
+        "后台队伍沿血槽找到筹码制造室，收集成品筹码迫使No.9现身。",
+        "艾斯利操控血液攻击队伍，战斗中陈澄与闻雅分别发挥攻击和控制作用。",
+        "陈澄斩断艾斯利后，温简言以赛马场必须宣布冠军的职责规则迫使她完成宣布。",
+        "艾斯利死亡，赛马场比赛继续并公布季观夺冠。"
+      ],
+      "investigation": [
+        {
+          "id": "no9-duty-constraint",
+          "label": "荷官职责约束",
+          "category": "rule",
+          "summary": "No.9作为赛马场管理者，必须履行宣布比赛结果的职责，身份规则也限制了她的行动。"
+        },
+        {
+          "id": "ji-guan-race-victory",
+          "label": "季观夺冠",
+          "category": "event",
+          "summary": "季观成为赛马比赛冠军，债务清零并获得最终大奖。"
+        },
+        {
+          "id": "no9-blood-gem",
+          "label": "No.9遗留的红色玛瑙碎片",
+          "category": "item",
+          "summary": "艾斯利死亡后留下与费加洛宝石材质相似的红色玛瑙碎片，温简言判断它属于梅斯维斯体系的钥匙碎片。"
+        },
+        {
+          "id": "gentleman-expulsion-plan",
+          "label": "利用禁斗规则驱逐绅士",
+          "category": "clue",
+          "summary": "苏成提示黄毛利用赛马场的旧规则诱使绅士动手，使其被侍者强制驱逐。"
+        }
+      ],
+      "notes": [
+        "本章关键推进包括季观获胜与No.9死亡；玛瑙碎片是否能组合成完整权限钥匙仍需后续确认。"
+      ]
+    },
+    {
+      "id": "ch575-ji-guan-survives",
+      "chapter": 575,
+      "status": "verified",
+      "title": "季观获救与队伍坦白",
+      "viewpointSequence": [
+        "no9-announces-champion",
+        "minus-ten-recovery-room",
+        "ji-guan-reveals-ghost",
+        "wen-yaya-conversation"
+      ],
+      "summary": "No.9在温简言逼迫下宣布季观为冠军，季观的债务被清零并获得比赛大奖，但No.9随后死亡。她的尸体消失后留下红色玛瑙碎片，温简言判断这是梅斯维斯阵营权限钥匙的一部分。季观被送回负十层，虽然失去双眼和手指但生命无忧，并向温简言坦白自己体内寄宿着一只鬼，双方意识维持脆弱平衡。闻雅随后向温简言说明，队伍愿意承担风险，不希望再被保护而失去自由。",
+      "events": [
+        "No.9宣布七号赛马季观获胜，冠军债务清零并获得大奖。",
+        "No.9因伤势死亡，赛马场演播室内留下红色玛瑙碎片。",
+        "温简言推断玛瑙碎片属于梅斯维斯的权限钥匙，其他碎片可能在核心荷官手中。",
+        "温简言在负十层找到季观，确认其生命稳定但伤势严重。",
+        "季观坦白体内寄宿着一只鬼，鬼的意识与自身意识维持暂时平衡，若鬼完全复苏，他将失去自我。",
+        "闻雅向温简言道歉并表达队伍希望主动承担风险，愿意成为完成目标的同行者。"
+      ],
+      "investigation": [
+        {
+          "id": "ji-guan-ghost-parasite",
+          "label": "季观体内寄宿的鬼",
+          "category": "major-clue",
+          "summary": "季观体内有一只鬼，与他的意识维持脆弱平衡；鬼完全复苏时将接管身体。"
+        },
+        {
+          "id": "ji-guan-immortality-cost",
+          "label": "不死能力的代价",
+          "category": "rule",
+          "summary": "寄宿的鬼使季观难以死亡，但使用其力量会加速意识平衡崩溃。"
+        },
+        {
+          "id": "mesvis-gem-fragment",
+          "label": "梅斯维斯玛瑙碎片",
+          "category": "item",
+          "summary": "No.9死亡后留下的红色玛瑙碎片可能是取得赌场区域权限的钥匙组成部分。"
+        },
+        {
+          "id": "team-freedom-pledge",
+          "label": "队伍主动承担风险",
+          "category": "event",
+          "summary": "闻雅代表队伍表达愿意为共同目标承担风险，不再只接受温简言单方面保护。"
+        }
+      ],
+      "notes": [
+        "季观体内鬼的最终命运尚未揭示，不能提前写成可控或已解决。"
+      ]
+    },
+    {
+      "id": "ch576-team-consent-and-banquet",
+      "chapter": 576,
+      "status": "verified",
+      "title": "队伍的选择与第二次船长晚宴",
+      "viewpointSequence": [
+        "wen-yaya-agreement",
+        "captains-banquet-arrival",
+        "team-strategy",
+        "banquet-guest-arrival"
+      ],
+      "summary": "温简言确认闻雅与队伍即使面临死亡也愿意为自由承担风险，接受他们主动参与行动。第二次船长晚宴开始，季观因伤留在房间休养。队伍发现自己因拍卖会和赛马场行动受到众多主播关注。温简言判断神谕仍被困在负五层，决定暂缓前往负五层，转而计划猎杀核心荷官，收集梅斯维斯的玛瑙碎片。晚宴菜品和舞会本身没有上次那种死亡陷阱，但结束时一批被黑衣与面具遮蔽的非人来客入场，其中一人认出温简言并邀请他跳舞，实际是巫烛。",
+      "events": [
+        "温简言向闻雅确认队伍是否愿意承担死亡风险，闻雅明确答应。",
+        "第二次船长晚宴在一层大厅举行，季观留在负十层休养。",
+        "祁潜提醒温简言，他们在副本中的行动已引来过多关注。",
+        "温简言决定暂缓进入负五层，提出猎杀核心荷官以收集梅斯维斯的玛瑙碎片。",
+        "亚历克斯主持晚宴，餐食和音乐未出现上次伊顿伊森设置的陷阱。",
+        "费加洛告知酬金只到账一半，温简言据此推测拍卖会与买家之间达成某种和解。",
+        "一群黑衣面具来客进入大厅并邀请主播跳舞，温简言认出其中一位是巫烛。",
+        "巫烛告知这些来客暂时不会在晚宴中杀人，温简言与他共舞并准备进一步交流。"
+      ],
+      "investigation": [
+        {
+          "id": "team-consent",
+          "label": "队伍同意承担风险",
+          "category": "event",
+          "summary": "队伍明确同意在共同目标下主动承担危险，而非由温简言独自承担所有代价。"
+        },
+        {
+          "id": "hunt-core-dealers",
+          "label": "猎杀核心荷官计划",
+          "category": "plan",
+          "summary": "温简言计划击败赌场核心荷官，收集玛瑙碎片以取得梅斯维斯阵营的权限。"
+        },
+        {
+          "id": "second-banquet-no-trap",
+          "label": "第二次晚宴规则变化",
+          "category": "clue",
+          "summary": "亚历克斯主持的第二次晚宴没有复现伊顿伊森设置的海产品和尸体舞会陷阱。"
+        },
+        {
+          "id": "buyers-settlement-half-fee",
+          "label": "拍卖会与买家的和解迹象",
+          "category": "clue",
+          "summary": "费加洛只收到一半酬金，温简言据此推测拍卖会与买家之间达成了某种程度的和解。"
+        },
+        {
+          "id": "masked-guests",
+          "label": "黑衣面具来客",
+          "category": "threat",
+          "summary": "非人来客进入晚宴并邀请主播跳舞，巫烛确认他们暂时不会在此处杀人。"
+        },
+        {
+          "id": "wuzhu-masked-dancer",
+          "label": "面具舞伴是巫烛",
+          "category": "character",
+          "summary": "温简言从面具下的金色眼睛认出舞伴是巫烛，巫烛以特殊状态离开负十八层。"
+        }
+      ],
+      "notes": [
+        "第576章结尾仍在晚宴舞会期间，后续对话与来客目的待第577章继续核实。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 571,
-  "progressNote": "第542章仅核对开场片段；第543—571章已按源文件正文整理。第563章和第571章目前为部分核实，后续仍需补读。第572章起尚未核实。"
+  "lastVerifiedChapter": 576,
+  "progressNote": "第542章仅核对开场片段；第543—576章已逐章整理，其中第563章、第571章仍标记为部分核实。第577章起尚未核实。"
 }
