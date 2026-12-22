@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-561-partial-542",
+  "contentStatus": "verified-through-chapter-566-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -1065,8 +1065,247 @@
       "notes": [
         "关于幸运号的真实来源仍是推断，尚未在本章证实。"
       ]
+    },
+    {
+      "id": "ch562-blood-pact-and-voyage-theory",
+      "chapter": 562,
+      "status": "verified",
+      "title": "巫烛恢复与逆航推论",
+      "viewpointSequence": [
+        "cabin-alliance",
+        "next-day-team-briefing",
+        "minus-seven-meeting"
+      ],
+      "summary": "巫烛吸收温简言提供的血液后，形体与声音变得稳定，但仍无法自由干扰直播或隐藏自身。温简言要求他暂居戒指，并约定每天进入戒指交流。次日温简言向队友解释航线逆行的推论，认为幸运号可能从其他地方驶入主播大厅，如今正沿原路返回；要接近真相，队伍必须继续向更深层推进。",
+      "events": [
+        "巫烛询问并接受温简言提供的血液，状态明显恢复。",
+        "巫烛说明自己在幸运游轮副本中受到强限制，无法稳定干扰直播间或隐匿身形。",
+        "温简言要求巫烛回到戒指中，并约定每天进入戒指一次交换情报。",
+        "温简言向队友说明船只航线逆行，推测幸运号并非梦魇原生造物，而是正在返回起点。",
+        "队伍讨论深入更深层的必要性，并安排成员与祁潜等人合作在负二层赚取资金。",
+        "温简言独自前往负七层，与费加洛继续推进拍卖相关安排。"
+      ],
+      "investigation": [
+        {
+          "id": "daily-ring-meeting",
+          "label": "每日戒指会面约定",
+          "category": "rule",
+          "summary": "巫烛暂居衔尾蛇戒指，温简言答应每天进入戒指一次。"
+        },
+        {
+          "id": "reverse-voyage-hypothesis",
+          "label": "幸运号逆航推论",
+          "category": "major-clue",
+          "summary": "温简言推测游轮正在沿原路线返回起点，航行终点可能是副本结束的关键。"
+        },
+        {
+          "id": "deeper-decks-needed",
+          "label": "深入更深层的必要性",
+          "category": "clue",
+          "summary": "队伍认为只有继续向下探索，才能接近游轮与梦魇之间的核心秘密。"
+        }
+      ],
+      "notes": [
+        "游轮真实来源和航线终点仍属推论，不能提前作为已证实设定。"
+      ]
+    },
+    {
+      "id": "ch563-auction-plan-seed",
+      "chapter": 563,
+      "status": "verified-partial",
+      "title": "拍卖会计划的铺垫",
+      "viewpointSequence": [
+        "minus-seven-meeting-with-figaro"
+      ],
+      "summary": "温简言与费加洛继续会面，确认费加洛此前提出的道具寄售渠道仍可使用。温简言要求费加洛协助联系拍卖事宜，为后续围绕拍卖会展开的计划做准备。",
+      "events": [
+        "温简言在负七层与费加洛会合。",
+        "费加洛追问温简言下一步计划，并表示愿意配合客户提出的要求。",
+        "温简言确认可以通过费加洛渠道将道具送入拍卖会，并要求他安排联系。"
+      ],
+      "investigation": [
+        {
+          "id": "figaro-consignment-channel",
+          "label": "费加洛的寄售渠道",
+          "category": "clue",
+          "summary": "费加洛作为拍卖会供货商之一，可以协助客户将道具送入拍卖会。"
+        }
+      ],
+      "notes": [
+        "本章可见读取范围只覆盖章节开头；此条仅记录已读取部分，不代表整章完成。"
+      ]
+    },
+    {
+      "id": "ch564-sell-self-to-enter-auction",
+      "chapter": 564,
+      "status": "verified",
+      "title": "把自己变成拍卖品",
+      "viewpointSequence": [
+        "minus-seven-strategy-meeting",
+        "auction-warehouse-cage",
+        "team-funds-transfer",
+        "guild-reaction"
+      ],
+      "summary": "温简言向费加洛说明真正目标仍是取得死海古卷，并提出把自己作为拍卖品送上拍卖台，以利用压轴拍品在三天拍卖结束前尚未完成交割的时间差，进入拍卖会内部接近古卷。费加洛同意交易并签署合约。拍卖会的特殊锁链会在温简言试图开启直播时造成剧痛，限制其积分与道具使用，但衔尾蛇戒指仍留在身上。温简言将大部分资产转给陈默，告知队伍自己将消失两天。",
+      "events": [
+        "温简言向费加洛提出将自己作为拍卖品上架，目标是利用交割时间差接近死海古卷。",
+        "费加洛确认这一计划风险极高，但因交易收益与趣味性而同意合作。",
+        "温简言被关入拍卖会仓库的铁笼，手脚与颈部被特殊锁链束缚。",
+        "温简言尝试打开直播界面，锁链随即触发剧痛，阻断直播权限和主播能力。",
+        "温简言确认衔尾蛇戒指仍然绑定在自己身上，作为最后的后备手段。",
+        "温简言将几乎全部积分转给陈默，并留言要求队伍不要做危险的事。",
+        "神谕得知温简言成为拍卖品，绅士决定参与竞拍并谋求其所有权。"
+      ],
+      "investigation": [
+        {
+          "id": "self-auction-plan",
+          "label": "以自身作为竞品",
+          "category": "plan",
+          "summary": "温简言计划借助压轴拍品交割延迟，进入拍卖会内部接近死海古卷。"
+        },
+        {
+          "id": "auction-restraint",
+          "label": "拍卖会特殊锁链",
+          "category": "threat",
+          "summary": "锁链会在尝试开启直播时触发剧痛，限制主播的直播、积分和背包道具能力。"
+        },
+        {
+          "id": "snake-ring-remains",
+          "label": "衔尾蛇戒指仍然绑定",
+          "category": "item",
+          "summary": "特殊锁链未能解除衔尾蛇戒指的绑定，温简言保留了这一后备可能。"
+        },
+        {
+          "id": "team-funds-transfer",
+          "label": "队伍资产转交陈默",
+          "category": "event",
+          "summary": "温简言将几乎全部余额转给陈默，要求队伍在自己消失期间避免冒险。"
+        },
+        {
+          "id": "gentleman-bid-intent",
+          "label": "绅士的竞拍意图",
+          "category": "threat",
+          "summary": "绅士得知温简言成为竞品后决定参与竞拍，意图获取对他的控制权。"
+        }
+      ],
+      "notes": [
+        "拍卖计划与最终能否拿到死海古卷仍取决于后续章节行动。"
+      ]
+    },
+    {
+      "id": "ch565-human-lot-announced",
+      "chapter": 565,
+      "status": "verified",
+      "title": "首位人类竞品公示",
+      "viewpointSequence": [
+        "team-reacts-to-transfer",
+        "su-cheng-proposal",
+        "auction-house-crowd"
+      ],
+      "summary": "陈默收到温简言转来的巨额资产和短讯，队伍意识到他正在独自执行危险计划。陈澄随后发来拍卖会公示照片，确认温简言被列为首位人类竞品。苏成来到队伍休息室，劝他们不要参与无法取胜的竞价，并提出可以帮助他们取得温简言真正想要的东西。与此同时，消息传遍副本，拍卖会因温简言上架而吸引大量参与者。",
+      "events": [
+        "陈默确认温简言将几乎全部资产转给自己，并要求队伍不要做危险的事。",
+        "陈澄发现拍卖会竞品目录中出现温简言的名字，拍卖会将其标为首位人类竞品。",
+        "队伍震惊于温简言被拍卖，开始讨论是否参与竞价。",
+        "苏成来到休息室，劝队伍不要用全部积蓄参与竞拍，并提出可以帮助他们取得温简言真正想要的东西。",
+        "拍卖消息传遍副本，持有邀请函的主播大量涌向拍卖会。",
+        "绅士与费加洛在贵宾包厢会面，神谕确认会参与竞拍。"
+      ],
+      "investigation": [
+        {
+          "id": "human-lot-notice",
+          "label": "人类竞品公示",
+          "category": "document",
+          "summary": "拍卖会首次将人类主播列为竞品，温简言被评为SSS级特殊收藏品。"
+        },
+        {
+          "id": "su-cheng-offer",
+          "label": "苏成的提议",
+          "category": "clue",
+          "summary": "苏成劝队伍不要直接参与竞价，并提出帮助他们取得温简言真正想要的东西。"
+        },
+        {
+          "id": "auction-crowd-surge",
+          "label": "拍卖会人潮激增",
+          "category": "event",
+          "summary": "温简言成为竞品的消息引发大量主播与势力进入拍卖会。"
+        },
+        {
+          "id": "auction-gentleman-figaro",
+          "label": "绅士与费加洛的交易",
+          "category": "clue",
+          "summary": "绅士与费加洛仍在围绕温简言的拍卖和控制权谋求合作。"
+        }
+      ],
+      "notes": [
+        "苏成的提议内容尚未在本章完全展开，不能替他补写后续执行细节。"
+      ]
+    },
+    {
+      "id": "ch566-two-hundred-billion-sale",
+      "chapter": 566,
+      "status": "verified",
+      "title": "两百亿竞拍与死海古卷到手",
+      "viewpointSequence": [
+        "human-lot-auction",
+        "figaro-gentleman-negotiation",
+        "auction-warehouse-escape-attempt"
+      ],
+      "summary": "温简言作为SSS级人类竞品登台，利用言语与姿态煽动竞价，价格迅速飙升。丹朱出价一百亿后，神秘包厢继续加价，最终以两百亿成交。绅士没有亲自竞价，而是转向与费加洛交易，企图在拍卖结束前利用交割时间差夺取温简言的所有权。温简言被运至房间后成功砸开普通笼锁，找到死海古卷，但走廊出现鬼打墙与夜间敲门危险，他只能暂时退回笼中。",
+      "events": [
+        "温简言以SSS级人类竞品身份被推上拍卖台，起拍价十亿积分。",
+        "温简言主动刺激观众继续竞价，拍卖价格迅速上升。",
+        "丹朱报价一百亿，神秘包厢持续抬价，最终竞价以两百亿成交。",
+        "绅士没有直接竞价，而是向费加洛提出新的高额服务交易，试图利用拍卖品交割延迟控制温简言。",
+        "队伍得知最终成交价为两百亿，但无法确认买家身份。",
+        "温简言被送入拍卖会安排的房间，成功取得死海古卷。",
+        "温简言尝试离开房间，发现走廊似乎循环回到原点，舱房内不断传出敲门声，寒意迫使他退回笼中。",
+        "温简言推断当前区域仍属于住宿层，认为找到电梯可能是离开该区域的关键。"
+      ],
+      "investigation": [
+        {
+          "id": "human-auction-price",
+          "label": "两百亿成交价",
+          "category": "event",
+          "summary": "温简言作为SSS级人类竞品最终以两百亿积分成交，买家身份未在本章揭晓。"
+        },
+        {
+          "id": "mystery-bidder",
+          "label": "神秘包厢竞拍者",
+          "category": "clue",
+          "summary": "最终抬价者没有公开身份，报价通过包厢牌子传达。"
+        },
+        {
+          "id": "figaro-gentleman-deal",
+          "label": "绅士收买费加洛",
+          "category": "threat",
+          "summary": "绅士试图以高额报酬让费加洛协助在交割前控制温简言。"
+        },
+        {
+          "id": "dead-sea-scroll-acquired",
+          "label": "死海古卷取得",
+          "category": "item",
+          "summary": "温简言利用自己成为竞品的计划，成功在拍卖会内部取得死海古卷。"
+        },
+        {
+          "id": "auction-restraint-lock",
+          "label": "笼锁与特殊镣铐",
+          "category": "rule",
+          "summary": "特殊镣铐限制主播能力，但普通笼锁仍可通过外力破坏。"
+        },
+        {
+          "id": "auction-cabin-loop",
+          "label": "拍卖会住宿区循环",
+          "category": "threat",
+          "summary": "房间外走廊疑似循环，舱门后存在夜间危险，笼子暂时成为安全区域。"
+        }
+      ],
+      "notes": [
+        "最终买家身份尚未揭示。",
+        "死海古卷已被温简言取得，但尚未完成逃离与交割问题。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 561,
-  "progressNote": "第542章仅核对开场片段；第543—561章已按源文件正文逐章整理。原文件中章节559标题位于第558章正文末段，章节索引已记录实际行号。第562章起尚未核实。"
+  "lastVerifiedChapter": 566,
+  "progressNote": "第542章仅核对开场片段；第543—566章已按源文件正文整理。第563章仅覆盖已读取的开头片段，后续仍需补核。第567章起尚未核实。"
 }
