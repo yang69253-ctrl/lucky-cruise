@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "verified-through-chapter-566-partial-542",
+  "contentStatus": "verified-through-chapter-571-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -1304,8 +1304,249 @@
         "最终买家身份尚未揭示。",
         "死海古卷已被温简言取得，但尚未完成逃离与交割问题。"
       ]
+    },
+    {
+      "id": "ch567-wuzhu-helps-and-floor18",
+      "chapter": 567,
+      "status": "verified",
+      "title": "巫烛协助与负十八层线索",
+      "viewpointSequence": [
+        "auction-cage-night",
+        "wuzhu-appears",
+        "cabin-search",
+        "floor-number-discovered"
+      ],
+      "summary": "温简言在拍卖会仓库的房间中与巫烛短暂会面，巫烛暂时遮蔽直播监视，但无法解除特殊锁链。温简言计划次日继续寻找出口，并允许巫烛短暂留在外面。天亮后，他进入相邻舱房调查，发现里面存在长期居住痕迹，并从旧铁牌上认出数字18，确认自己身处负十八层。",
+      "events": [
+        "巫烛在黑暗中现身，短暂遮蔽拍卖会对温简言的监视。",
+        "巫烛检查特殊锁链，确认无法解除；他也不清楚自己想要的东西是否就在附近。",
+        "温简言计划次日寻找这一层的出口，并安排巫烛每隔一段时间回到戒指中。",
+        "天亮后温简言进入相邻舱房调查，发现衣物、书籍和生活痕迹。",
+        "温简言从旧铁牌上发现数字18，确认自己处于负十八层。"
+      ],
+      "investigation": [
+        {
+          "id": "wuzhu-blind-monitoring",
+          "label": "巫烛短暂遮蔽监视",
+          "category": "ability",
+          "summary": "巫烛能够在这一层短暂干扰监视，但无法解除特殊锁链。"
+        },
+        {
+          "id": "minus-eighteen-numberplate",
+          "label": "负十八层门牌",
+          "category": "clue",
+          "summary": "相邻舱房内发现标有18的旧铁牌，确认温简言所在区域为负十八层。"
+        },
+        {
+          "id": "occupied-cabin-traces",
+          "label": "舱房居住痕迹",
+          "category": "clue",
+          "summary": "房间中存在旧衣物、床铺褶皱和书籍，说明这里曾有人长期活动。"
+        }
+      ],
+      "notes": [
+        "本章确认层数，但尚未揭示负十八层的真实功能与所有危险。"
+      ]
+    },
+    {
+      "id": "ch568-restore-doorplates",
+      "chapter": 568,
+      "status": "verified",
+      "title": "归还门牌与走廊解封",
+      "viewpointSequence": [
+        "minus-eighteen-realization",
+        "doorplate-test",
+        "dark-corridor-escape"
+      ],
+      "summary": "温简言意识到负十八层可能是副本核心，也可能只是误导。为了离开循环走廊，他将拆下的门牌重新贴回舱门，触发房间内的黑暗存在复苏。随着一块块门牌归位，走廊灯光逐一熄灭，原本循环的空间逐渐恢复通路，但所有房间中的存在也随黑暗释放。温简言在逃跑中摔倒，死海古卷一度脱手，巫烛短暂出手帮助他脱困，温简言重新找回古卷，并发现其纸页与此前得到的人皮纸来自同一本书。",
+      "events": [
+        "温简言确认自己在负十八层，并意识到此处未必就是副本核心。",
+        "他发现舱门上的门牌位置存在空缺，将铁牌贴回后，房间内的存在开始敲门。",
+        "温简言逐一归还走廊门牌，灯光逐渐熄灭，循环走廊开始缩短。",
+        "门牌全部归位后，走廊内的黑暗存在获得自由，温简言在黑暗中向电梯方向逃跑。",
+        "温简言摔倒，死海古卷脱手；巫烛短暂帮助他抵挡黑暗并解除部分束缚。",
+        "温简言重新找回死海古卷，发现书页材料类似人类皮肤，且书中存在两处被撕走的缺页。",
+        "他辨认出此前在其他副本得到的人皮纸正是从死海古卷撕下。"
+      ],
+      "investigation": [
+        {
+          "id": "doorplate-release",
+          "label": "归还门牌释放房间存在",
+          "category": "rule",
+          "summary": "将被取下的门牌重新贴回舱门，会使房间内的存在复苏并影响走廊空间。"
+        },
+        {
+          "id": "corridor-lights",
+          "label": "走廊灯光与安全",
+          "category": "rule",
+          "summary": "灯光维持时房间内的存在受到限制，门牌归位后灯光熄灭，走廊保护失效。"
+        },
+        {
+          "id": "dead-sea-scroll-skin",
+          "label": "死海古卷的皮肤质地",
+          "category": "major-clue",
+          "summary": "古卷纸页触感类似人类皮肤，内部存在两处被撕走的缺页。"
+        },
+        {
+          "id": "torn-human-skin-pages",
+          "label": "跨副本人皮纸关联",
+          "category": "major-clue",
+          "summary": "温简言确认此前在平安疗养院和兴旺酒店出现的人皮纸，均来自死海古卷。"
+        }
+      ],
+      "notes": [
+        "巫烛出手只提供短暂窗口，不代表他已完全恢复力量。"
+      ]
+    },
+    {
+      "id": "ch569-figaro-double-cross",
+      "chapter": 569,
+      "status": "verified",
+      "title": "绅士与费加洛的双重算计",
+      "viewpointSequence": [
+        "elevator-encounter",
+        "gentleman-controls-wen",
+        "figaro-breaks-contract",
+        "wen-exposes-cane"
+      ],
+      "summary": "温简言逃出负十八层时遇到绅士和费加洛，被费加洛利用所有权锁链拖入电梯。绅士试图借此控制温简言，但费加洛随即撕毁与绅士的契约，显露自己想独占温简言的真实意图。温简言并未慌乱，而是指出费加洛依赖手杖上的红宝石通行，并揭示自己早已调包宝石、且将真正的道具转移给队友。双方局势因此逆转。",
+      "events": [
+        "温简言在负十八层逃跑途中遇到绅士和费加洛。",
+        "费加洛通过锁链将温简言拖入电梯，绅士借名义所有权对他施压。",
+        "绅士与费加洛离开负十八层，费加洛撕毁与绅士的契约，试图独占温简言。",
+        "温简言揭示费加洛的手杖宝石是其在副本内自由通行的关键道具。",
+        "温简言指出自己早已调包宝石，并将真正道具转移到队友背包中。",
+        "温简言以费加洛失去关键道具、得罪神谕且失去管理层庇护为筹码，迫使对方重新考虑合作。"
+      ],
+      "investigation": [
+        {
+          "id": "figaro-ownership-chain",
+          "label": "所有权锁链",
+          "category": "rule",
+          "summary": "在拍卖品正式交割前，名义所有权持有人可利用锁链控制竞品。"
+        },
+        {
+          "id": "figaro-cane-gem",
+          "label": "费加洛手杖红宝石",
+          "category": "item",
+          "summary": "手杖顶端的鸽血红宝石与费加洛在幸运游轮内自由通行有关。"
+        },
+        {
+          "id": "gem-swap",
+          "label": "红宝石调包",
+          "category": "clue",
+          "summary": "温简言趁与费加洛擦肩时调换宝石，并将真正道具转移给队友。"
+        },
+        {
+          "id": "figaro-management-pact",
+          "label": "费加洛与管理层的盟约",
+          "category": "clue",
+          "summary": "温简言推断红宝石代表费加洛与游轮管理层之间的通行盟约。"
+        }
+      ],
+      "notes": [
+        "费加洛最终是否会履行新合作，要看第570章后续。"
+      ]
+    },
+    {
+      "id": "ch570-release-and-team-secret",
+      "chapter": 570,
+      "status": "verified",
+      "title": "重签契约与队伍的秘密行动",
+      "viewpointSequence": [
+        "figaro-truce",
+        "team-reunion-minus-four",
+        "dan-zhu-and-qi-qian",
+        "season-plan"
+      ],
+      "summary": "费加洛选择休战，双方重新签署契约，他解除温简言的锁链，温简言恢复主播权限。温简言取回此前转交陈默的红宝石并交还费加洛，随后与队伍在负四层会合，却发现队伍成员并未全部在场。闻雅说明神谕正快速向负六层推进，队伍必须突破负四层。另一条视角中，丹朱与祁潜交谈，暗示负十八层发生的变化在她的预期之内。随后揭示队伍已制定计划，由季观主动成为赛马，以便在赛马场内制造突破口。",
+      "events": [
+        "费加洛同意休战并重新签署契约，主动解除温简言身上的特殊锁链。",
+        "温简言恢复主播权限，更换衣物并联系队伍。",
+        "温简言从陈默处取回红宝石，交还给费加洛，完成双方交易。",
+        "温简言发现队伍成员不齐，闻雅说明神谕已接近负六层，必须尽快突破负四层。",
+        "丹朱与祁潜谈及负十八层的开启，暗示她对事件有所预料。",
+        "数小时前，季观决定主动成为赛马，以便从赛马场内部寻找破局机会。"
+      ],
+      "investigation": [
+        {
+          "id": "new-figaro-contract",
+          "label": "重新签订费加洛契约",
+          "category": "event",
+          "summary": "费加洛解除锁链，温简言恢复主播权限，双方以新契约暂时休战。"
+        },
+        {
+          "id": "ruby-returned",
+          "label": "红宝石归还",
+          "category": "event",
+          "summary": "温简言从队友处取回真正的红宝石并交还费加洛。"
+        },
+        {
+          "id": "oracle-minus-six-race",
+          "label": "神谕推进至负六层",
+          "category": "clue",
+          "summary": "队伍得知神谕正快速向负六层推进，负四层的封锁必须尽快突破。"
+        },
+        {
+          "id": "dan-zhu-knows-floor18",
+          "label": "丹朱知晓负十八层变化",
+          "category": "clue",
+          "summary": "丹朱似乎预料到负十八层会被开启，但其真实计划尚未揭示。"
+        },
+        {
+          "id": "ji-guan-volunteer-horse",
+          "label": "季观主动成为赛马",
+          "category": "plan",
+          "summary": "季观自愿成为赛马，队伍准备从赛马场内部寻找破局机会。"
+        }
+      ],
+      "notes": [
+        "本章揭示队伍采取了主动方案，但其具体执行在第571章继续。"
+      ]
+    },
+    {
+      "id": "ch571-rescue-race-start",
+      "chapter": 571,
+      "status": "verified-partial",
+      "title": "赛马场救援计划启动",
+      "viewpointSequence": [
+        "race-arena",
+        "team-outside-support",
+        "no9-horse-race-plan"
+      ],
+      "summary": "温简言得知队友为了帮助自己，决定不再只是等待，而是主动进入负四层赛马场寻找突破口。季观自愿成为赛马，黄毛利用视觉强化观察场内障碍，玛琪以灵媒能力向季观传递信息，协助他避开陷阱。与此同时，陈默、闻雅等人从赛场外寻找负责赛马项目的No.9荷官，准备从管理者处寻找另一条通路。陈澄也加入行动。",
+      "events": [
+        "队伍决定利用赛马场机制营救季观并寻找通向下一层的机会。",
+        "季观自愿成为赛马，进入赛场参赛。",
+        "黄毛负责观察障碍位置，玛琪利用灵媒能力向季观传递预警。",
+        "队伍其他成员留在赛场外，计划寻找No.9荷官艾斯利。",
+        "陈澄赶到并加入队伍，准备协助进入荷官所在区域。"
+      ],
+      "investigation": [
+        {
+          "id": "no9-aisley",
+          "label": "No.9荷官艾斯利",
+          "category": "character",
+          "summary": "负责赛马场项目的核心荷官，比赛进行时会出现在屏幕中。"
+        },
+        {
+          "id": "race-psychic-assist",
+          "label": "赛场外灵媒协助",
+          "category": "mechanism",
+          "summary": "玛琪能够突破赛场限制向季观传递危险信息，黄毛负责提供障碍位置。"
+        },
+        {
+          "id": "race-boss-route",
+          "label": "从荷官寻找突破口",
+          "category": "plan",
+          "summary": "队伍计划找到赛马场管理荷官，利用负二层经验从管理者处寻找通关突破口。"
+        }
+      ],
+      "notes": [
+        "本条仅覆盖已读取的第571章主要段落；赛马比赛后续结果与队伍进入荷官区域后的事件待续读核实。"
+      ]
     }
   ],
-  "lastVerifiedChapter": 566,
-  "progressNote": "第542章仅核对开场片段；第543—566章已按源文件正文整理。第563章仅覆盖已读取的开头片段，后续仍需补核。第567章起尚未核实。"
+  "lastVerifiedChapter": 571,
+  "progressNote": "第542章仅核对开场片段；第543—571章已按源文件正文整理。第563章和第571章目前为部分核实，后续仍需补读。第572章起尚未核实。"
 }
