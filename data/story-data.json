@@ -9,7 +9,7 @@
     },
     "adaptationRule": "仅以概述、调查索引和进度组织呈现；不复制原著长段文字，不改写事件顺序与结局。"
   },
-  "contentStatus": "partial",
+  "contentStatus": "verified-through-chapter-546-partial-542",
   "segments": [
     {
       "id": "ch542-opening",
@@ -54,6 +54,221 @@
         "原著存在并行视角；正式内容必须逐段按原文顺序记录，不能仅凭本字段推定完整章节顺序。",
         "尚未核实的细节不得补写。"
       ]
+    },
+    {
+      "id": "ch543-first-night-assignment",
+      "chapter": 543,
+      "status": "verified",
+      "title": "第一晚的住宿规则",
+      "viewpointSequence": [
+        "casino-assembly",
+        "group-of-wen-jianyan"
+      ],
+      "summary": "赌场倒计时结束后，伊顿伊森宣布游轮正式起航，并以高额房费和极短计息周期的借贷规则迫使主播选择新住宿区。众人抽取房间层级与舱号，温简言进入负八层丁区的单人舱。",
+      "events": [
+        "倒计时归零，赌场大门关闭，伊顿伊森现身并宣布航程开始。",
+        "游轮要求主播更换住宿区域，房费为每晚一百万筹码；借贷按每小时3%计息。",
+        "主播通过抽取小球取得楼层与舱号，温简言抽到负八层、丁42房。",
+        "众人乘坐异常电梯前往负八层，住宿走廊按甲乙丙丁分区，环境条件逐级恶化。"
+      ],
+      "investigation": [
+        {
+          "id": "hourly-interest",
+          "label": "每小时3%的借贷利息",
+          "category": "rule",
+          "summary": "借贷利息按小时计算，住宿费用与债务共同构成持续的生存压力。"
+        },
+        {
+          "id": "cabin-lottery",
+          "label": "住宿舱号抽取",
+          "category": "mechanism",
+          "summary": "通过玻璃球抽取楼层与舱号；球内藏有对应舱室钥匙。"
+        },
+        {
+          "id": "deck-minus-eight",
+          "label": "负八层住宿区",
+          "category": "location",
+          "summary": "新开放的住宿区位于游轮地下，走廊分区且环境条件存在差异。"
+        },
+        {
+          "id": "ding-42-key",
+          "label": "丁42钥匙牌",
+          "category": "item",
+          "summary": "温简言抽到的舱室钥匙对应丁42房。"
+        }
+      ],
+      "notes": [
+        "本章按源文件第五百四十三章标题及正文核对。"
+      ]
+    },
+    {
+      "id": "ch544-ceiling-eye",
+      "chapter": 544,
+      "status": "verified",
+      "title": "天花板裂缝中的眼睛",
+      "viewpointSequence": [
+        "wen-jianyan-cabin",
+        "morning-group-meeting"
+      ],
+      "summary": "温简言在丁区狭小舱房中休息，并重新思考副本成型、苏成预言与神谕的关联。夜间，舱房天花板裂缝渗出海水，裂缝中出现死者眼睛。结合其他房间的情况，他判断负八层住宿区将逐步失守，并决定带队友提前迁往更深层。",
+      "events": [
+        "温简言检查丁42舱房，并回顾副本开启与此前预言线索之间的联系。",
+        "夜间海水从天花板裂缝渗入，裂缝中出现死者眼睛；预警道具没有触发。",
+        "次日队伍交流住宿情况，温简言判断丁区将率先失守，其他区域也只是时间先后。",
+        "温简言决定让队友一同迁往负九层，同时自己前往负七层查看拍卖会公示。"
+      ],
+      "investigation": [
+        {
+          "id": "ceiling-crack",
+          "label": "天花板裂缝",
+          "category": "environment",
+          "summary": "丁42舱房天花板出现扩大的裂缝，并向室内渗入海水。"
+        },
+        {
+          "id": "dead-eye",
+          "label": "裂缝中的死者眼睛",
+          "category": "threat",
+          "summary": "裂缝中央出现属于死者的眼睛，表明住宿区的危险正在向下侵入。"
+        },
+        {
+          "id": "warning-item-not-triggered",
+          "label": "未触发的预警道具",
+          "category": "clue",
+          "summary": "温简言遭到窥视但预警道具没有触发，说明当时的现象并未按常规攻击方式发生。"
+        },
+        {
+          "id": "floor-safety-decay",
+          "label": "住宿区安全递减",
+          "category": "rule",
+          "summary": "不同舱房受到侵入的时间存在差异，但负八层整体安全性正在下降。"
+        }
+      ],
+      "notes": [
+        "关于预警道具未触发的原因只记录正文明确描述，不额外推演机制。"
+      ]
+    },
+    {
+      "id": "ch545-auction-and-dice-floor",
+      "chapter": 545,
+      "status": "verified",
+      "title": "拍卖会公示与负二层骰局",
+      "viewpointSequence": [
+        "wen-jianyan-deck-minus-seven",
+        "guild-at-casino-minus-two"
+      ],
+      "summary": "温简言前往负七层，查看次日拍卖藏品公示，并从费加洛处确认游轮管理者无法离船等信息。随后他与公会成员会合，得知地下赌场存在楼层准入门槛和杠杆规则；负二层只有骰子项目。温简言遇到暗火成员安辛、童谣，并得知祁潜在赌局中消失且没有留下替死纸人讯息。",
+      "events": [
+        "温简言在负七层观察肖像画，并与费加洛会面。",
+        "拍卖会公示次日藏品，但尚未出现温简言寻找的死海古卷。",
+        "费加洛透露游轮三名管理者无法离船；船长情况未知。",
+        "公会成员调查地下赌场，发现负一层无资金门槛、负二层需达到资金门槛且强制双倍杠杆，其他楼层暂不可进入。",
+        "负二层只开放骰子赌博；童谣说明赌局输家会留下印记。",
+        "祁潜在一次全押后消失，替死纸人背面没有出现通常应有的遗言。"
+      ],
+      "investigation": [
+        {
+          "id": "auction-notice",
+          "label": "拍卖藏品公示",
+          "category": "document",
+          "summary": "拍卖会提前公示次日藏品名称，但公示内容不包含完整品级和用途。"
+        },
+        {
+          "id": "dead-sea-scroll-absent",
+          "label": "死海古卷尚未公示",
+          "category": "clue",
+          "summary": "温简言在当日公示清单中没有找到目标藏品。"
+        },
+        {
+          "id": "management-cannot-leave",
+          "label": "管理者无法离船",
+          "category": "rule",
+          "summary": "费加洛确认游轮三名管理者无法离开游轮；船长是否受同一限制未知。"
+        },
+        {
+          "id": "casino-entry-threshold",
+          "label": "地下赌场准入门槛",
+          "category": "rule",
+          "summary": "不同赌场楼层设置不同准入条件，主播当前可进入的楼层受到限制。"
+        },
+        {
+          "id": "double-leverage",
+          "label": "负二层双倍杠杆",
+          "category": "rule",
+          "summary": "负二层赌局的输赢按双倍赌资计算。"
+        },
+        {
+          "id": "dice-only-floor",
+          "label": "负二层仅有骰子项目",
+          "category": "location",
+          "summary": "负二层整层只开放骰子赌博。"
+        },
+        {
+          "id": "qi-qian-disappearance",
+          "label": "祁潜赌局中消失",
+          "category": "event",
+          "summary": "祁潜全押后消失，替死纸人背面没有留下讯息，情况异常。"
+        }
+      ],
+      "notes": [
+        "章节内从负七层到负二层的场景顺序按正文记录。",
+        "不得把祁潜的消失直接描述为死亡；下一章才揭示其状态。"
+      ]
+    },
+    {
+      "id": "ch546-no8-and-qi-qian",
+      "chapter": 546,
+      "status": "verified",
+      "title": "No.8的骰局与祁潜归来",
+      "viewpointSequence": [
+        "casino-minus-two-dice-table",
+        "wen-jianyan-explains-rule",
+        "qi-qian-revealed"
+      ],
+      "summary": "温简言接手暗火与No.8的骰局，先以小额赌局观察对方，再提高赌注诱使荷官暴露异常。通过连续交锋，他确认赌桌允许双方使用手段作弊，但作弊一旦被揭穿就要付出代价。温简言以不揭露秘密为条件换得一枚黑色骰子，骰子随后显现出祁潜的形态，祁潜并未真正死亡。",
+      "events": [
+        "暗火成员为维持红色赌桌而持续下注，温简言接手与No.8对局。",
+        "温简言观察到输家会在身体上留下红色印记。",
+        "他提高赌注诱使No.8出千，并通过后续局势变化迫使对方交出一枚黑色骰子。",
+        "温简言说明赌场赌桌存在可作弊规则，但作弊被识破的一方将承担代价。",
+        "黑色骰子显现出祁潜，祁潜恢复意识，证实其此前并非真正死亡。"
+      ],
+      "investigation": [
+        {
+          "id": "red-mark",
+          "label": "赌局失败印记",
+          "category": "mechanism",
+          "summary": "输掉赌局后，参与者身体上会出现红色印记。"
+        },
+        {
+          "id": "no8-cheating",
+          "label": "No.8疑似出千",
+          "category": "clue",
+          "summary": "温简言通过赌局试探确认荷官存在作弊行为。"
+        },
+        {
+          "id": "cheating-cost",
+          "label": "作弊被揭穿的代价",
+          "category": "rule",
+          "summary": "赌桌允许使用手段作弊，但作弊一旦被发现，作弊方将付出代价。"
+        },
+        {
+          "id": "black-die",
+          "label": "黑色骰子",
+          "category": "item",
+          "summary": "温简言从No.8处取得的骰子能够显现祁潜。"
+        },
+        {
+          "id": "qi-qian-alive",
+          "label": "祁潜并未真正死亡",
+          "category": "revelation",
+          "summary": "祁潜被困于骰子相关状态中，最终借由黑色骰子重新显现。"
+        }
+      ],
+      "notes": [
+        "温简言如何具体反制荷官作弊的细节，后续章节需结合原文继续核实；本章只记录已明确揭示的规则与结果。"
+      ]
     }
-  ]
+  ],
+  "lastVerifiedChapter": 546,
+  "progressNote": "第542章仅核对开场片段；第543—546章已按源文件标题及正文逐章核对。后续章节尚未核实。"
 }
