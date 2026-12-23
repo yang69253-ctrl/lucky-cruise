@@ -79,6 +79,32 @@ h1{font-weight:400;letter-spacing:.22em;font-size:clamp(36px,9vw,58px);margin:20
 .cinema-btn{border:1px solid #c7a87588;background:#090d12d9;padding:12px 18px;color:#e7d5b4;font:11px system-ui;letter-spacing:.12em}
 .cinema-progress{font:9px system-ui;color:#b9a98e;letter-spacing:.15em}.cinema-inspect{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);border:1px solid #d4dfe0aa;background:#081016bb;color:#e2e8e4;padding:10px 15px;font:10px system-ui;opacity:0;pointer-events:none}
 #cinema.reveal .cinema-inspect{opacity:1;pointer-events:auto}
+
+/* Cinematic polish pass */
+#cinema{isolation:isolate}
+.cinema-bg{will-change:transform;filter:brightness(.28) saturate(.48) hue-rotate(165deg) contrast(1.12)}
+.cinema-bg:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 52% 27%,#9eb7c022,transparent 38%),linear-gradient(90deg,#02050a88,transparent 45%,#02050a55);animation:lightBreath 6s ease-in-out infinite alternate}
+@keyframes lightBreath{to{opacity:.42;transform:scale(1.04)}}
+#cinema:before{content:"";position:absolute;z-index:2;inset:-20%;pointer-events:none;opacity:.22;background:radial-gradient(ellipse at 20% 70%,#b9c9d522,transparent 28%),radial-gradient(ellipse at 75% 35%,#8ca5b422,transparent 24%);filter:blur(22px);animation:fogDrift 16s ease-in-out infinite alternate}
+@keyframes fogDrift{to{transform:translate3d(4%,-2%,0) scale(1.12)}}
+.cinema-shade{z-index:1}
+.cinema-crack,.cinema-eye,.cinema-water{z-index:2}
+.cinema-copy,.cinema-top,.cinema-controls,.cinema-inspect{z-index:4}
+.cinema-copy{padding:18px 17px 20px;border-left:1px solid #c6ad7b88;background:linear-gradient(90deg,#070b10d9,transparent);backdrop-filter:blur(2px)}
+.cinema-line{max-width:520px;min-height:3.6em;opacity:1;transition:opacity .25s}
+.cinema-kicker{display:flex;align-items:center;gap:9px}
+.cinema-kicker:before{content:"";width:18px;height:1px;background:#c5a878}
+.cinema-inspect{z-index:5;box-shadow:0 0 22px #a9c8d522;animation:inspectPulse 2.4s ease-in-out infinite}
+@keyframes inspectPulse{50%{box-shadow:0 0 28px #a9c8d566;border-color:#d8e5e5}}
+.cinema-btn:active,.cinema-inspect:active{transform:scale(.97)}
+.cinema-controls{z-index:5}
+.cinema-progress{display:flex;align-items:center;gap:9px}
+.cinema-progress:after{content:"";display:block;width:54px;height:1px;background:linear-gradient(90deg,#c4a574 25%,#ffffff30 25%)}
+#cinema.reveal .cinema-crack{animation:crackFlash 1.1s ease-out}
+@keyframes crackFlash{0%{opacity:0;filter:brightness(4)}35%{filter:brightness(2)}100%{opacity:.9;filter:brightness(1)}}
+#cinema.reveal .cinema-eye{animation:eyeOpen 1.5s cubic-bezier(.16,.8,.25,1) both}
+@keyframes eyeOpen{0%{transform:translate(-50%,-50%) scale(.05,.05);opacity:0}65%{transform:translate(-50%,-50%) scale(1.2,.7);opacity:1}100%{transform:translate(-50%,-50%) scale(1,1);opacity:1}}
+@media(max-height:680px){.cinema-copy{bottom:calc(90px + env(safe-area-inset-bottom));min-height:90px}.cinema-line{font-size:16px}}
 </style></head>
 <body>
 <section id="intro" class="view active"><div class="intro-frame"><div class="eyebrow">NIGHTMARE LIVE · CASE FILE</div><h1>幸运游轮</h1><div class="intro-sub">欢迎登船</div><button class="enter" id="enter">进入副本</button><p class="intro-meta">INTERACTIVE STORY ARCHIVE<br>CHAPTER 542 — 627</p></div></section>
@@ -154,13 +180,13 @@ const cinemaBeats=[
 {tag:"SCENE 01 · CABIN DING-42",line:"夜间，丁区42号舱房的天花板出现裂缝。"},
 {tag:"SCENE 02 · WATER",line:"海水开始从裂缝中渗入室内。",reveal:true},
 {tag:"SCENE 03 · THE EYE",line:"裂缝中央，出现了一只属于死者的眼睛。",reveal:true,inspect:true},
-{tag:"SCENE 04 · MORNING",line:"次日，温简言判断负八层住宿区将逐步失守。"}
-];let cinemaIndex=0;
-function renderCinemaBeat(){const b=cinemaBeats[cinemaIndex];el("cinema").classList.toggle("reveal",!!b.reveal);el("cinemaKicker").textContent=b.tag;el("cinemaLine").textContent=b.line;el("cinemaProgress").textContent=String(cinemaIndex+1).padStart(2,"0")+" / 04";el("cinemaNext").textContent=cinemaIndex===3?"返回场景":"继续";el("cinemaInspect").style.display=b.inspect?"block":"none"}
+{tag:"SCENE 04 · DECK -7",line:"随后，温简言前往负七层，查看拍卖公示。"}
+];let cinemaIndex=0;let cinemaTypingToken=0;
+function renderCinemaBeat(){const b=cinemaBeats[cinemaIndex];const token=++cinemaTypingToken;el("cinema").classList.toggle("reveal",!!b.reveal);el("cinemaKicker").textContent=b.tag;el("cinemaLine").textContent="";let n=0;const type=()=>{if(token!==cinemaTypingToken)return;n=Math.min(n+2,b.line.length);el("cinemaLine").textContent=b.line.slice(0,n);if(n<b.line.length)setTimeout(type,34)};type();el("cinemaProgress").textContent=String(cinemaIndex+1).padStart(2,"0")+" / 04";el("cinemaNext").textContent=cinemaIndex===3?"返回场景":"继续";el("cinemaInspect").style.display=b.inspect?"block":"none"}
 el("cinemaBtn").onclick=()=>{cinemaIndex=0;renderCinemaBeat();el("cinema").classList.add("show")};
-el("cinemaExit").onclick=()=>el("cinema").classList.remove("show");
-el("cinemaNext").onclick=()=>{if(cinemaIndex<3){cinemaIndex++;renderCinemaBeat()}else{el("cinema").classList.remove("show");state.storyChapter=544;persist();renderScene()}};
-el("cinemaInspect").onclick=()=>{el("cinemaLine").textContent="调查记录：裂缝中出现死者眼睛；预警道具没有触发。";el("cinemaInspect").textContent="已记录异象";el("cinemaInspect").disabled=true};
+el("cinemaExit").onclick=()=>{cinemaTypingToken++;el("cinema").classList.remove("show")};
+el("cinemaNext").onclick=()=>{if(cinemaIndex<3){cinemaIndex++;renderCinemaBeat()}else{cinemaTypingToken++;el("cinema").classList.remove("show");state.storyChapter=544;persist();renderScene()}};
+el("cinemaInspect").onclick=()=>{cinemaTypingToken++;el("cinemaLine").textContent="调查记录：裂缝中出现死者眼睛。预警道具没有触发。";el("cinemaInspect").textContent="已记录异象";el("cinemaInspect").disabled=true;el("cinemaProgress").textContent="CLUE SAVED";};
 
 el("enter").onclick=enterGame;el("mapBtn").onclick=()=>{renderMap();showView("map")};el("archiveBtn").onclick=()=>{renderArchive("observations");showView("archive")};el("storyBtn").onclick=()=>openStory();el("focusClose").onclick=resetFocus;el("focusBack").onclick=resetFocus;el("recordBtn").onclick=recordObservation;
 document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>showView(b.dataset.back));document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>renderArchive(b.dataset.tab));
