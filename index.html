@@ -122,6 +122,24 @@ h1{font-weight:400;letter-spacing:.22em;font-size:clamp(36px,9vw,58px);margin:20
 #cinema.shot-close .cinema-figure{transform:translateX(-50%) scale(1.12)}
 .cinema-character-label{position:absolute;z-index:4;left:50%;bottom:calc(46% + 10px);transform:translateX(-50%);font:9px system-ui;letter-spacing:.18em;color:#d4c5a8;white-space:nowrap;opacity:0;transition:opacity .8s;text-shadow:0 2px 8px #000}
 #cinema.character-in .cinema-character-label{opacity:.8}
+
+/* Interactive investigation layer */
+.cinema-hotspots{position:absolute;z-index:5;inset:0;pointer-events:none;opacity:0;transition:opacity .5s}
+#cinema.reveal .cinema-hotspots{opacity:1}
+.cinema-hotspot{position:absolute;pointer-events:auto;border:1px solid #d4e3e477;background:#0810189c;color:#e5e8df;padding:7px 10px;font:9px system-ui;letter-spacing:.12em;backdrop-filter:blur(5px);box-shadow:0 0 18px #a9c8d522;animation:hotspotBreath 2.8s ease-in-out infinite}
+.cinema-hotspot:before{content:"";display:inline-block;width:5px;height:5px;margin:0 7px 1px 0;border-radius:50%;background:#c5dce0;box-shadow:0 0 9px #d5e9ef}
+.crack-hotspot{left:20%;top:18%}.water-hotspot{right:12%;top:39%}.eye-hotspot{left:44%;top:29%}
+@keyframes hotspotBreath{50%{border-color:#e3d1aacc;box-shadow:0 0 22px #c9dce044}}
+.cinema-clue{position:absolute;z-index:8;left:7%;right:7%;bottom:calc(95px + env(safe-area-inset-bottom));padding:16px 17px 14px;background:linear-gradient(135deg,#101820f5,#080c11f2);border:1px solid #bca27488;box-shadow:0 18px 50px #000b;backdrop-filter:blur(12px);opacity:0;transform:translateY(16px);pointer-events:none;transition:all .28s}
+.cinema-clue.open{opacity:1;transform:translateY(0);pointer-events:auto}
+.cinema-clue-head{display:flex;justify-content:space-between;align-items:center;color:#bda477;font:9px system-ui;letter-spacing:.17em}
+.cinema-clue-close{border:0;background:none;color:#cbbd9f;font-size:12px}
+.cinema-clue-title{margin-top:13px;font-size:17px;color:#f0e7d7}
+.cinema-clue p{font-size:12px;line-height:1.8;color:#c7cbd0;margin:8px 0}
+.cinema-clue small{color:#9d8c6e;font-size:9px;letter-spacing:.1em}
+.cinema-inspect{top:auto;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap}
+#cinema.clue-open .cinema-copy{opacity:.22}
+@media(max-height:680px){.cinema-clue{bottom:calc(78px + env(safe-area-inset-bottom));padding:12px}.cinema-clue p{font-size:11px}}
 </style></head>
 <body>
 <section id="intro" class="view active"><div class="intro-frame"><div class="eyebrow">NIGHTMARE LIVE · CASE FILE</div><h1>幸运游轮</h1><div class="intro-sub">欢迎登船</div><button class="enter" id="enter">进入副本</button><p class="intro-meta">INTERACTIVE STORY ARCHIVE<br>CHAPTER 542 — 627</p></div></section>
@@ -133,7 +151,7 @@ h1{font-weight:400;letter-spacing:.22em;font-size:clamp(36px,9vw,58px);margin:20
  <section class="focus-panel" id="focusPanel"><div class="focus-top"><span class="focus-tag">ENVIRONMENTAL INSPECTION</span><button class="text-action" id="focusClose">返回全景 ×</button></div><h3 class="focus-title" id="focusTitle"></h3><p class="focus-copy" id="focusCopy"></p><div class="focus-actions"><button class="text-action" id="focusBack">继续探索</button><button class="record-action" id="recordBtn">记录观察</button></div></section>
  <div class="toast" id="toast"></div>
 </section>
-<section id="cinema"><div class="cinema-bg"></div><div class="cinema-shade"></div><div class="cinema-crack"></div><div class="cinema-eye"></div><div class="cinema-water"></div><div class="cinema-dust"></div><div class="cinema-figure" aria-label="温简言背影剪影"><div class="figure-hair"></div><div class="figure-head"></div><div class="figure-coat"></div><div class="figure-arm"></div></div><div class="cinema-character-label">温简言 · 背影</div><div class="cinema-top"><span>LUCKY CRUISE / CH.544</span><button class="cinema-btn" id="cinemaExit">退出演出</button></div><button class="cinema-inspect" id="cinemaInspect">调查裂缝中的异象</button><div class="cinema-copy"><div class="cinema-kicker" id="cinemaKicker"></div><div class="cinema-line" id="cinemaLine"></div></div><div class="cinema-controls"><span class="cinema-progress" id="cinemaProgress">01 / 04</span><button class="cinema-btn" id="cinemaNext">继续</button></div></section>
+<section id="cinema"><div class="cinema-bg"></div><div class="cinema-shade"></div><div class="cinema-crack"></div><div class="cinema-eye"></div><div class="cinema-water"></div><div class="cinema-dust"></div><div class="cinema-figure" aria-label="温简言背影剪影"><div class="figure-hair"></div><div class="figure-head"></div><div class="figure-coat"></div><div class="figure-arm"></div></div><div class="cinema-character-label">温简言 · 背影</div><div class="cinema-top"><span>LUCKY CRUISE / CH.544</span><button class="cinema-btn" id="cinemaExit">退出演出</button></div><div class="cinema-hotspots" id="cinemaHotspots"><button class="cinema-hotspot crack-hotspot" data-clue="crack">裂缝</button><button class="cinema-hotspot water-hotspot" data-clue="water">海水</button><button class="cinema-hotspot eye-hotspot" data-clue="eye">眼睛</button></div><div class="cinema-clue" id="cinemaClue"><div class="cinema-clue-head"><span>FIELD NOTE / 调查记录</span><button class="cinema-clue-close" id="cinemaClueClose">关闭 ×</button></div><div class="cinema-clue-title" id="cinemaClueTitle"></div><p id="cinemaClueText"></p><small id="cinemaClueStatus"></small></div><button class="cinema-inspect" id="cinemaInspect">查看调查记录</button><div class="cinema-copy"><div class="cinema-kicker" id="cinemaKicker"></div><div class="cinema-line" id="cinemaLine"></div></div><div class="cinema-controls"><span class="cinema-progress" id="cinemaProgress">01 / 04</span><button class="cinema-btn" id="cinemaNext">继续</button></div></section>
 <section id="story" class="view story-view"><div class="page-head"><div><small>VERIFIED STORY ROUTE</small><h2>剧情章节</h2></div><button class="close-page" data-back="play">返回场景</button></div><div class="story-toolbar"><span id="storyStatus">正在读取已核对章节…</span><button id="storyBackToList">章节目录</button></div><div class="story-layout"><div class="chapter-list" id="chapterList"></div><article class="story-detail" id="storyDetail"><div class="empty">正在载入章节梗概。</div></article></div></section>
 <section id="map" class="view"><div class="page-head"><div><small>SHIP DIRECTORY</small><h2>游轮区域</h2></div><button class="close-page" data-back="play">返回场景</button></div><p class="map-intro">选择一个已开放的区域进入调查。场景中的可调查物件以微光标记。</p><div class="map-grid" id="mapGrid"></div></section>
 
@@ -199,11 +217,19 @@ const cinemaBeats=[
 {tag:"SCENE 03 · THE EYE",line:"裂缝中央，出现了一只属于死者的眼睛。",reveal:true,inspect:true},
 {tag:"SCENE 04 · DECK -7",line:"随后，温简言前往负七层，查看拍卖公示。"}
 ];let cinemaIndex=0;let cinemaTypingToken=0;
-function renderCinemaBeat(){const b=cinemaBeats[cinemaIndex];const token=++cinemaTypingToken;el("cinema").classList.toggle("reveal",!!b.reveal);el("cinema").classList.toggle("character-in",cinemaIndex>=1);el("cinema").classList.toggle("shot-close",cinemaIndex===2);el("cinema").classList.toggle("shot-wide",cinemaIndex===0||cinemaIndex===3);el("cinemaKicker").textContent=b.tag;el("cinemaLine").textContent="";let n=0;const type=()=>{if(token!==cinemaTypingToken)return;n=Math.min(n+2,b.line.length);el("cinemaLine").textContent=b.line.slice(0,n);if(n<b.line.length)setTimeout(type,34)};type();el("cinemaProgress").textContent=String(cinemaIndex+1).padStart(2,"0")+" / 04";el("cinemaNext").textContent=cinemaIndex===3?"返回场景":"继续";el("cinemaInspect").style.display=b.inspect?"block":"none"}
+function renderCinemaBeat(){const b=cinemaBeats[cinemaIndex];const token=++cinemaTypingToken;el("cinema").classList.remove("clue-open");el("cinemaClue").classList.remove("open");el("cinema").classList.toggle("reveal",!!b.reveal);el("cinema").classList.toggle("character-in",cinemaIndex>=1);el("cinema").classList.toggle("shot-close",cinemaIndex===2);el("cinema").classList.toggle("shot-wide",cinemaIndex===0||cinemaIndex===3);el("cinemaKicker").textContent=b.tag;el("cinemaLine").textContent="";let n=0;const type=()=>{if(token!==cinemaTypingToken)return;n=Math.min(n+2,b.line.length);el("cinemaLine").textContent=b.line.slice(0,n);if(n<b.line.length)setTimeout(type,34)};type();el("cinemaProgress").textContent=String(cinemaIndex+1).padStart(2,"0")+" / 04";el("cinemaNext").textContent=cinemaIndex===3?"返回场景":"继续";el("cinemaInspect").style.display=b.inspect?"block":"none";el("cinemaHotspots").style.display=b.reveal?"block":"none";el("cinemaHotspots").style.pointerEvents=b.reveal?"auto":"none";el("cinemaInspect").textContent="查看调查记录";el("cinemaInspect").disabled=false;}
 el("cinemaBtn").onclick=()=>{cinemaIndex=0;renderCinemaBeat();el("cinema").classList.add("show")};
 el("cinemaExit").onclick=()=>{cinemaTypingToken++;el("cinema").classList.remove("show")};
 el("cinemaNext").onclick=()=>{if(cinemaIndex<3){cinemaIndex++;renderCinemaBeat()}else{cinemaTypingToken++;el("cinema").classList.remove("show");state.storyChapter=544;persist();renderScene()}};
-el("cinemaInspect").onclick=()=>{cinemaTypingToken++;el("cinemaLine").textContent="调查记录：裂缝中出现死者眼睛。预警道具没有触发。";el("cinemaInspect").textContent="已记录异象";el("cinemaInspect").disabled=true;el("cinemaProgress").textContent="CLUE SAVED";};
+const cinemaClues={
+crack:{title:"天花板裂缝",text:"丁区42号舱房的天花板出现异常裂缝。",status:"观察对象 · 房间结构"},
+water:{title:"渗出的海水",text:"海水从裂缝中渗入舱房，异常现象并非普通漏水。",status:"观察对象 · 异常液体"},
+eye:{title:"裂缝中的眼睛",text:"裂缝中出现一只属于死者的眼睛。原著记载：预警道具没有触发。",status:"关键线索 · 已记录"}
+};
+function openCinemaClue(key){const clue=cinemaClues[key];if(!clue)return;el("cinemaClueTitle").textContent=clue.title;el("cinemaClueText").textContent=clue.text;el("cinemaClueStatus").textContent=clue.status;el("cinemaClue").classList.add("open");el("cinema").classList.add("clue-open");if(key==="eye"){el("cinemaInspect").textContent="已记录关键异象";el("cinemaProgress").textContent="CLUE SAVED";}}
+el("cinemaHotspots").querySelectorAll("[data-clue]").forEach(b=>b.onclick=()=>openCinemaClue(b.dataset.clue));
+el("cinemaInspect").onclick=()=>openCinemaClue("eye");
+el("cinemaClueClose").onclick=()=>{el("cinemaClue").classList.remove("open");el("cinema").classList.remove("clue-open")};
 
 el("enter").onclick=enterGame;el("mapBtn").onclick=()=>{renderMap();showView("map")};el("archiveBtn").onclick=()=>{renderArchive("observations");showView("archive")};el("storyBtn").onclick=()=>openStory();el("focusClose").onclick=resetFocus;el("focusBack").onclick=resetFocus;el("recordBtn").onclick=recordObservation;
 document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>showView(b.dataset.back));document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>renderArchive(b.dataset.tab));
