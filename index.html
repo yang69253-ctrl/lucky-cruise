@@ -243,6 +243,7 @@ const scenes=[
 ]}
 ];
 const storeKey="lucky-cruise-v4";let state={scene:"lobby",observations:[],started:false};try{state={...state,...JSON.parse(localStorage.getItem(storeKey)||"{}")}}catch(e){}
+document.body.classList.toggle("reduce-motion",state.reduceMotion===true);
 const el=id=>document.getElementById(id);let activeObject=null;let archiveTab="observations";let storyData=null;let selectedSegment=null;
 function persist(){try{localStorage.setItem(storeKey,JSON.stringify(state))}catch(e){}}
 function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id))}
