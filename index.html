@@ -186,7 +186,7 @@ body.reduce-motion .cinema-figure{transition:none!important}
 <section id="intro" class="view active"><div class="intro-frame"><div class="eyebrow">NIGHTMARE LIVE · CASE FILE</div><h1>幸运游轮</h1><div class="intro-sub">欢迎登船</div><button class="enter" id="enter">进入副本</button><p class="intro-meta">INTERACTIVE STORY ARCHIVE<br>CHAPTER 542 — 627</p></div></section>
 <section id="play" class="view">
  <div class="world-viewport" id="viewport"><div class="world" id="world"><div class="art" id="art"></div><div id="markers"></div></div><div class="scene-grain"></div></div>
- <header class="topbar"><span class="brandmark">LUCKY CRUISE</span><span class="chaptermark" id="chapter">CH. 542</span><button class="minimal-btn" id="archiveBtn">档案</button></header>
+ <header class="topbar"><span class="brandmark">LUCKY CRUISE</span><span class="chaptermark" id="chapter">CH. 542</span><div style="display:flex;gap:7px;align-items:center"><button class="minimal-btn" id="musicBtn" aria-label="开启背景音乐">♫ 音乐</button><button class="minimal-btn" id="archiveBtn">档案</button></div></header>
  <div class="scene-label"><strong id="sceneName">大厅</strong><small id="sceneEn">GRAND ATRIUM</small></div>
  <div class="bottom-ui" id="bottomUI"><div class="caption"><em id="sceneCount">AREA 01 / 06</em><span id="captionText">轻触画面中的微光，观察周围环境。</span></div><div class="tools"><button class="round-btn" id="storyBtn" aria-label="剧情"><span>剧情</span></button><button class="round-btn" id="cinemaBtn" aria-label="剧情演出"><span>演出</span></button><button class="round-btn" id="mapBtn" aria-label="区域"><span>区域</span></button></div></div>
  <section class="focus-panel" id="focusPanel"><div class="focus-top"><span class="focus-tag">ENVIRONMENTAL INSPECTION</span><button class="text-action" id="focusClose">返回全景 ×</button></div><h3 class="focus-title" id="focusTitle"></h3><p class="focus-copy" id="focusCopy"></p><div class="focus-actions"><button class="text-action" id="focusBack">继续探索</button><button class="record-action" id="recordBtn">记录观察</button></div></section>
@@ -248,7 +248,7 @@ const el=id=>document.getElementById(id);let activeObject=null;let archiveTab="o
 function persist(){try{localStorage.setItem(storeKey,JSON.stringify(state))}catch(e){}}
 function showView(id){document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active",v.id===id))}
 function current(){return scenes.find(s=>s.id===state.scene)||scenes[0]}
-function enterGame(){state.started=true;persist();showView("play");renderScene()}
+function enterGame(){state.started=true;persist();showView("play");renderScene();startAmbientMusic()}
 function renderScene(){const s=current();el("art").style.backgroundImage='url("assets/backgrounds/'+s.img+'")';el("sceneName").textContent=s.name;el("sceneEn").textContent=s.en;el("sceneCount").textContent="AREA "+String(scenes.indexOf(s)+1).padStart(2,"0")+" / 06";el("captionText").textContent=s.caption;el("chapter").textContent="CH. "+(state.storyChapter||542);el("markers").innerHTML="";
 s.objects.forEach((o,i)=>{const b=document.createElement("button");b.className="marker"+(state.observations.includes(s.id+":"+i)?" seen":"");b.style.setProperty("--x",o.x+"%");b.style.setProperty("--y",o.y+"%");b.setAttribute("aria-label","观察："+o.title);b.onclick=()=>inspect(o,i);el("markers").appendChild(b)});resetFocus()}
 function inspect(o,i){activeObject={...o,index:i};const vp=el("viewport"),rect=vp.getBoundingClientRect(),scale=2.05,px=rect.width*o.x/100,py=rect.height*o.y/100;const tx=rect.width/2-px*scale,ty=rect.height/2-py*scale;el("world").style.transform="translate3d("+tx+"px,"+ty+"px,0) scale("+scale+")";el("focusTitle").textContent=o.title;el("focusCopy").textContent=o.copy;const key=state.scene+":"+i;const seen=state.observations.includes(key);el("recordBtn").textContent=seen?"已记录":"记录观察";el("recordBtn").disabled=seen;el("recordBtn").style.opacity=seen?".5":"1";el("focusPanel").classList.add("show");el("bottomUI").style.opacity="0";el("bottomUI").style.pointerEvents="none"}
@@ -297,6 +297,44 @@ function openCinemaClue(key){const clue=cinemaClues[key];if(!clue)return;state.c
 el("cinemaHotspots").querySelectorAll("[data-clue]").forEach(b=>b.onclick=()=>openCinemaClue(b.dataset.clue));
 el("cinemaInspect").onclick=()=>openCinemaClue("eye");
 el("cinemaClueClose").onclick=()=>{el("cinemaClue").classList.remove("open");el("cinema").classList.remove("clue-open")};
+
+
+// Original ambient score: a slow, wordless dark-ocean drone synthesized locally with Web Audio.
+let ambientAudio=null,ambientMaster=null,ambientTimer=null,ambientStep=0;
+const ambientChords=[
+ [73.42,110.00,146.83,174.61,220.00],
+ [58.27,87.31,116.54,146.83,174.61],
+ [87.31,130.81,174.61,220.00,261.63],
+ [65.41,98.00,130.81,164.81,196.00]
+];
+function setupAmbientMusic(){
+ if(ambientAudio)return;
+ const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+ ambientAudio=new AC();ambientMaster=ambientAudio.createGain();ambientMaster.gain.value=0;
+ const filter=ambientAudio.createBiquadFilter();filter.type="lowpass";filter.frequency.value=620;filter.Q.value=.45;
+ ambientMaster.connect(filter);filter.connect(ambientAudio.destination);
+ const voices=[];
+ [0.20,0.13,0.085,0.055,0.028].forEach((level,i)=>{
+  const o=ambientAudio.createOscillator(),g=ambientAudio.createGain();
+  o.type=i<2?"sine":"triangle";o.frequency.value=ambientChords[0][i];
+  g.gain.value=level;o.connect(g);g.connect(ambientMaster);o.start();voices.push(o);
+ });
+ const shimmer=ambientAudio.createOscillator(),sg=ambientAudio.createGain(),sfilter=ambientAudio.createBiquadFilter();
+ shimmer.type="sine";shimmer.frequency.value=440;sfilter.type="lowpass";sfilter.frequency.value=1150;sg.gain.value=.012;
+ shimmer.connect(sfilter);sfilter.connect(sg);sg.connect(ambientMaster);shimmer.start();
+ ambientAudio._voices=voices;ambientAudio._shimmer=shimmer;
+}
+function startAmbientMusic(){
+ try{setupAmbientMusic();if(!ambientAudio)return;ambientAudio.resume();ambientMaster.gain.cancelScheduledValues(ambientAudio.currentTime);ambientMaster.gain.setTargetAtTime(.48,ambientAudio.currentTime,.9);
+  if(ambientTimer===null){const playChord=()=>{if(!ambientAudio||ambientAudio.state!=="running")return;const now=ambientAudio.currentTime,chord=ambientChords[ambientStep%ambientChords.length];ambientAudio._voices.forEach((v,i)=>v.frequency.setTargetAtTime(chord[i],now,2.4));ambientAudio._shimmer.frequency.setTargetAtTime([440,392,523.25,349.23][ambientStep%4],now,3.2);ambientStep++;};playChord();ambientTimer=window.setInterval(playChord,8000);}
+  el("musicBtn").textContent="♫ 音乐开";el("musicBtn").setAttribute("aria-label","关闭背景音乐");
+ }catch(e){el("musicBtn").textContent="音乐不可用"}
+}
+function stopAmbientMusic(){
+ if(!ambientAudio||!ambientMaster)return;ambientMaster.gain.setTargetAtTime(0,ambientAudio.currentTime,.18);
+ el("musicBtn").textContent="♫ 音乐关";el("musicBtn").setAttribute("aria-label","开启背景音乐");
+}
+el("musicBtn").onclick=()=>{if(ambientMaster&&ambientMaster.gain.value>.02){stopAmbientMusic()}else{startAmbientMusic()}};
 
 el("enter").onclick=enterGame;el("mapBtn").onclick=()=>{renderMap();showView("map")};el("archiveBtn").onclick=()=>{renderArchive("observations");showView("archive")};el("storyBtn").onclick=()=>openStory();el("focusClose").onclick=resetFocus;el("focusBack").onclick=resetFocus;el("recordBtn").onclick=recordObservation;
 document.querySelectorAll("[data-back]").forEach(b=>b.onclick=()=>showView(b.dataset.back));document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>renderArchive(b.dataset.tab));
